@@ -1,0 +1,11 @@
+{
+  "result": "FAIL",
+  "mode": "prepublication",
+  "checked": {
+    "payload_files_hashed": 54
+  },
+  "errors": [
+    "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "application_runs": 0
+}

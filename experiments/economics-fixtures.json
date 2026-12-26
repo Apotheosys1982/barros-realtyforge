@@ -1,0 +1,8 @@
+{
+  "schema_version":"1.0",
+  "status":"ILLUSTRATIVE_ONLY",
+  "cases":[
+    {"id":"EC01","reclaimed_hours":10,"realized_hourly_contribution":30,"separately_established_revenue":0,"recurring_cost":150,"amortized_setup":50,"expected_net":100,"basis":"10×30−150−50=100; not a real buyer or measured result."},
+    {"id":"EC02","reclaimed_hours":4,"realized_hourly_contribution":30,"separately_established_revenue":0,"recurring_cost":150,"amortized_setup":50,"expected_net":-80,"basis":"4×30−150−50=-80; insufficient benefit in this hypothetical."}
+  ]
+}

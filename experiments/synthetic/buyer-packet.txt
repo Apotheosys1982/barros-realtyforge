@@ -1,0 +1,5 @@
+FICTIONAL TEST DATA — NOT A CONTRACT
+Page 1: Buyer record RF-B1. Person: Example Buyer A. Property: Fictional Lot 17 (no real address). Acceptance confirmed 2027-01-04. Closing candidate 2027-02-01.
+Page 2: Inspection document absent. Seller disclosure pending. Inspection offset: 10 calendar days after confirmed acceptance (fictional rule R-10).
+Page 3: Whitespace / blank page representation.
+Page 4: Unreadable date: 01/??/27. Never guess.

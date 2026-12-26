@@ -1,0 +1,162 @@
+{
+  "schema_version": "1.0",
+  "status": "PROPOSED",
+  "modules": [
+    {
+      "name": "DealDesk",
+      "operation": "intake",
+      "required_inputs": "workspace revision, side BUYER/SELLER, source ID/hash, broker checklist ID",
+      "outputs": "staged deal record, missing fields, source refs",
+      "permitted_effect": "PROPOSE_LOCAL",
+      "errors": [
+        "DUPLICATE_SOURCE",
+        "STALE_REVISION",
+        "DENIED"
+      ],
+      "state_transition": "DRAFT -> INTAKE_REVIEW -> ACTIVE only by approved local commit",
+      "implementation_status": "not_implemented"
+    },
+    {
+      "name": "DocumentIntelligence",
+      "operation": "review",
+      "required_inputs": "source ID, digest, page map, candidate field + locator, review decision",
+      "outputs": "page-aware extracted proposals, confidence/status, missing documents, reviewed values",
+      "permitted_effect": "PROPOSE_LOCAL",
+      "errors": [
+        "MISSING_SOURCE",
+        "UNCERTAIN",
+        "CONFLICTING",
+        "INVALID_INPUT"
+      ],
+      "state_transition": "REGISTERED -> PROPOSED -> REVIEW_PENDING -> confirmed/rejected",
+      "implementation_status": "not_implemented"
+    },
+    {
+      "name": "DeadlineEngine",
+      "operation": "evaluate",
+      "required_inputs": "confirmed anchor ISO date and timezone, explicit rule/version and offset, signed candidate status, as-of date",
+      "outputs": "due dates, unresolved reasons, source/anchor/rule refs, hold",
+      "permitted_effect": "READ",
+      "errors": [
+        "UNCERTAIN",
+        "MISSING_SOURCE",
+        "CONFLICTING",
+        "INVALID_INPUT"
+      ],
+      "state_transition": "proposed date remains separate until authorized reviewer",
+      "implementation_status": "not_implemented"
+    },
+    {
+      "name": "FollowUpAssistant",
+      "operation": "draft",
+      "required_inputs": "confirmed state revision, verified recipient ID, intent, pending response status",
+      "outputs": "draft text, payload digest, evidence refs or no-action disposition",
+      "permitted_effect": "PROPOSE_LOCAL",
+      "errors": [
+        "DENIED",
+        "UNKNOWN_RECIPIENT",
+        "STALE_REVISION",
+        "DUPLICATE_OPERATION"
+      ],
+      "state_transition": "DRAFT -> REVIEW_PENDING; no send",
+      "implementation_status": "not_implemented"
+    },
+    {
+      "name": "ContactIntelligence",
+      "operation": "reconcile",
+      "required_inputs": "workspace-scoped contact IDs, normalized authorized fields, sources",
+      "outputs": "candidate match/no-match/conflict with provenance; merge proposal only",
+      "permitted_effect": "READ",
+      "errors": [
+        "DENIED",
+        "CONFLICTING",
+        "INVALID_INPUT"
+      ],
+      "state_transition": "candidate -> review -> separately approved merge",
+      "implementation_status": "not_implemented"
+    },
+    {
+      "name": "PropertyIntelligence",
+      "operation": "verify",
+      "required_inputs": "property ID, allowed field, registered source key, observed_at/TTL, evidence locator and rights",
+      "outputs": "verified fact, stale/missing/unsupported status, source ID",
+      "permitted_effect": "READ",
+      "errors": [
+        "DENIED",
+        "STALE_SOURCE",
+        "MISSING_SOURCE",
+        "UNSUPPORTED"
+      ],
+      "state_transition": "source-limited fact -> verified or unknown; no valuation",
+      "implementation_status": "not_implemented"
+    },
+    {
+      "name": "DailyOperationsBriefing",
+      "operation": "summarize",
+      "required_inputs": "confirmed revision, explicit clock/timezone, obligations/gaps, pending responses",
+      "outputs": "deterministic worklist and draft status with due/overdue/unknown",
+      "permitted_effect": "PROPOSE_LOCAL",
+      "errors": [
+        "STALE_REVISION",
+        "INVALID_INPUT",
+        "DENIED"
+      ],
+      "state_transition": "draft only; stable occurrence and evidence",
+      "implementation_status": "not_implemented"
+    },
+    {
+      "name": "ResidentAgent",
+      "operation": "dispatch",
+      "required_inputs": "registered capability ID/version, typed args, scope, actor, effect, budget/revision",
+      "outputs": "pure result, approval-needed or denied receipt; occurrence and effect trace",
+      "permitted_effect": "READ",
+      "errors": [
+        "UNREGISTERED_CAPABILITY",
+        "DENIED",
+        "STALE_REVISION",
+        "APPROVAL_REQUIRED",
+        "DUPLICATE_OPERATION"
+      ],
+      "state_transition": "request -> schema/policy -> execute permitted read or proposal; no broad authority",
+      "implementation_status": "not_implemented"
+    },
+    {
+      "name": "PersistentWorkspace",
+      "operation": "recover",
+      "required_inputs": "snapshot inventory + manifest hash, tenant/revision, journal and current baseline",
+      "outputs": "staged recovered revision or integrity conflict; no overwrite",
+      "permitted_effect": "PROPOSE_LOCAL",
+      "errors": [
+        "INTEGRITY_FAILURE",
+        "DENIED",
+        "STALE_REVISION",
+        "DUPLICATE_OPERATION"
+      ],
+      "state_transition": "OPEN -> RECOVERY_STAGED -> separately reviewed commit",
+      "implementation_status": "not_implemented"
+    }
+  ],
+  "global_error_semantics": {
+    "INVALID_INPUT": "Malformed type, raw duplicate key or unexpected fields",
+    "DENIED": "Unauthorized scope/actor/tenant/operation; no effect",
+    "STALE_REVISION": "Expected revision not current, no write",
+    "DUPLICATE_OPERATION": "Same ID different intent denied; same intent existing receipt",
+    "UNCERTAIN": "Missing confirmation or ambiguous source; hold",
+    "CONFLICTING": "Evidence conflicts, human resolution",
+    "APPROVAL_REQUIRED": "Explicit current approval missing",
+    "INTEGRITY_FAILURE": "Digest/inventory mismatch; stage refused",
+    "MODEL_UNAVAILABLE": "Optional inference not usable; manual path remains",
+    "UNREGISTERED_CAPABILITY": "Not registered, zero dispatch",
+    "STALE_SOURCE": "Source expired; no assertion",
+    "MISSING_SOURCE": "Provenance unavailable",
+    "UNSUPPORTED": "Outside known rules/source or capability",
+    "UNKNOWN_RECIPIENT": "No verified recipient, no draft addressed or send"
+  },
+  "global_effects": [
+    "READ",
+    "PROPOSE_LOCAL",
+    "COMMIT_LOCAL",
+    "EXTERNAL"
+  ],
+  "external_effects_authorized": false
+}

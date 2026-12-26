@@ -1,0 +1,1 @@
+{"contract_version":"1.0","module":"ResidentAgent","effect":"EXTERNAL","effect":"READ"}

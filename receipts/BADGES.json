@@ -1,0 +1,40 @@
+{
+  "checked_at": "2026-12-26T03:52:30.779274+00:00",
+  "results": [
+    {
+      "url": "https://img.shields.io/badge/Genesis-v0.0.1-28465b?style=flat-square",
+      "http_status": 200,
+      "content_type": "image/svg+xml;charset=utf-8",
+      "svg": true,
+      "sha256": "77ee40c4420836eca24242e40ad01324d9ac851f35025a074e1f949fdfd0ad3d"
+    },
+    {
+      "url": "https://img.shields.io/badge/Status-research-63736e?style=flat-square",
+      "http_status": 200,
+      "content_type": "image/svg+xml;charset=utf-8",
+      "svg": true,
+      "sha256": "c77554668bb4c657c5dd4d78a68ac5650e291f0b2d02a8c29f2e0928f7871b1c"
+    },
+    {
+      "url": "https://img.shields.io/badge/Skills-18%20specified-35685c?style=flat-square",
+      "http_status": 200,
+      "content_type": "image/svg+xml;charset=utf-8",
+      "svg": true,
+      "sha256": "33334fad4f90aa4bc1413cdec84f472a0eec9b9dd221a87b88399530a4eb3695"
+    },
+    {
+      "url": "https://img.shields.io/badge/BARROS-reuse%20first-334b59?style=flat-square",
+      "http_status": 200,
+      "content_type": "image/svg+xml;charset=utf-8",
+      "svg": true,
+      "sha256": "ef86321b18dce6b826055a30b3860ace36d788a6e05ad0d056631bb3daef8668"
+    },
+    {
+      "url": "https://img.shields.io/badge/Implementation-not%20qualified-ab7045?style=flat-square",
+      "http_status": 200,
+      "content_type": "image/svg+xml;charset=utf-8",
+      "svg": true,
+      "sha256": "7eed87f96ce3e730f929b72a34a74c2ca4ea6afa2b23350c419c54bce15c606b"
+    }
+  ]
+}

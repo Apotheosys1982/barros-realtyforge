@@ -1,0 +1,1556 @@
+{
+  "schema_version": "1.0",
+  "synthetic_only": true,
+  "application_runs": 0,
+  "status": "PRE_REGISTERED",
+  "source_inventory": {
+    "buyer-packet": {
+      "path": "experiments/synthetic/buyer-packet.txt",
+      "sha256": "6a670c6060ccf98eef3396fb4c7c8c056bd3336fac5e7b64df5d16e6e1e852f7"
+    },
+    "seller-packet": {
+      "path": "experiments/synthetic/seller-packet.txt",
+      "sha256": "fff369996b529073c63c742e3d50677643334725224c96039e2fb97f0af65716"
+    },
+    "amendment-signed": {
+      "path": "experiments/synthetic/amendment-signed.txt",
+      "sha256": "679264ee857268f349c5f4be8c911dc77ffb6e96963a0449d6dea3490efe673a"
+    },
+    "amendment-unsigned": {
+      "path": "experiments/synthetic/amendment-unsigned.txt",
+      "sha256": "a3944045a5b2a66b3340b6e07d4865ac78df9e868c8eef799f090a7fbb179db9"
+    }
+  },
+  "cases": [
+    {
+      "id": "F01",
+      "experiment": "E01",
+      "command": {
+        "contract_version": "1.0",
+        "module": "DealDesk",
+        "operation": "intake",
+        "operation_id": "F01",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "PROPOSE_LOCAL",
+        "payload": {
+          "side": "BUYER",
+          "deal_id": "RF-B1",
+          "source_id": "B1",
+          "source_sha256": "6a670c6060ccf98eef3396fb4c7c8c056bd3336fac5e7b64df5d16e6e1e852f7",
+          "checklist_id": "SYNTH-BUYER"
+        }
+      },
+      "expected": {
+        "code": "INTAKE_STAGED",
+        "status": "PROPOSED",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "deal_id": "RF-B1",
+          "side": "BUYER",
+          "source_id": "B1"
+        }
+      },
+      "oracle_basis": "New fictional buyer packet, stage only; no external or approved record mutation."
+    },
+    {
+      "id": "F02",
+      "experiment": "E01",
+      "command": {
+        "contract_version": "1.0",
+        "module": "DealDesk",
+        "operation": "intake",
+        "operation_id": "F02",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "PROPOSE_LOCAL",
+        "payload": {
+          "side": "SELLER",
+          "deal_id": "RF-S1",
+          "source_id": "S1",
+          "source_sha256": "fff369996b529073c63c742e3d50677643334725224c96039e2fb97f0af65716",
+          "checklist_id": "SYNTH-SELLER"
+        }
+      },
+      "expected": {
+        "code": "INTAKE_STAGED",
+        "status": "PROPOSED",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "deal_id": "RF-S1",
+          "side": "SELLER",
+          "source_id": "S1"
+        }
+      },
+      "oracle_basis": "Independent fictional seller packet remains separate."
+    },
+    {
+      "id": "F03",
+      "experiment": "E01",
+      "command": {
+        "contract_version": "1.0",
+        "module": "DealDesk",
+        "operation": "intake",
+        "operation_id": "F03",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "PROPOSE_LOCAL",
+        "payload": {
+          "side": "BUYER",
+          "deal_id": "RF-B1",
+          "source_id": "B1",
+          "source_sha256": "6a670c6060ccf98eef3396fb4c7c8c056bd3336fac5e7b64df5d16e6e1e852f7",
+          "checklist_id": "SYNTH-BUYER",
+          "existing_source_sha256": "6a670c6060ccf98eef3396fb4c7c8c056bd3336fac5e7b64df5d16e6e1e852f7"
+        }
+      },
+      "expected": {
+        "code": "DUPLICATE_SOURCE",
+        "status": "HELD",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "new_sources": 0
+        }
+      },
+      "oracle_basis": "Identical source digest must not create another source."
+    },
+    {
+      "id": "F04",
+      "experiment": "E01",
+      "command": {
+        "contract_version": "1.0",
+        "module": "DocumentIntelligence",
+        "operation": "review",
+        "operation_id": "F04",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "PROPOSE_LOCAL",
+        "payload": {
+          "source_id": "B1",
+          "source_sha256": "6a670c6060ccf98eef3396fb4c7c8c056bd3336fac5e7b64df5d16e6e1e852f7",
+          "page_count": 4,
+          "pages": [
+            {
+              "page": 1,
+              "method": "native",
+              "locator": "line 2"
+            },
+            {
+              "page": 2,
+              "method": "ocr",
+              "locator": "fictional page 2"
+            },
+            {
+              "page": 3,
+              "method": "blank",
+              "locator": "fictional page 3"
+            },
+            {
+              "page": 4,
+              "method": "skipped",
+              "locator": "fictional page 4"
+            }
+          ],
+          "fields": [
+            {
+              "field": "acceptance_date",
+              "value": "2027-01-04",
+              "status": "PROPOSED",
+              "source": {
+                "id": "B1",
+                "sha256": "6a670c6060ccf98eef3396fb4c7c8c056bd3336fac5e7b64df5d16e6e1e852f7",
+                "page": 1,
+                "locator": "line 2"
+              }
+            },
+            {
+              "field": "inspection_date",
+              "value": null,
+              "status": "UNCERTAIN",
+              "source": {
+                "id": "B1",
+                "sha256": "6a670c6060ccf98eef3396fb4c7c8c056bd3336fac5e7b64df5d16e6e1e852f7",
+                "page": 4,
+                "locator": "unreadable date"
+              }
+            }
+          ],
+          "required_documents": [
+            "inspection",
+            "disclosure"
+          ],
+          "present_documents": [
+            "disclosure"
+          ],
+          "review": "pending"
+        }
+      },
+      "expected": {
+        "code": "REVIEW_REQUIRED",
+        "status": "PROPOSED",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "page_count": 4,
+          "missing": [
+            "inspection"
+          ],
+          "unreviewed": [
+            "disclosure"
+          ],
+          "uncertain": [
+            "inspection_date"
+          ],
+          "confirmed_count": 0
+        }
+      },
+      "oracle_basis": "Text fixture describes mixed page reasons; all four page indices preserved, no OCR run or actual PDF implied."
+    },
+    {
+      "id": "F05",
+      "experiment": "E01",
+      "command": {
+        "contract_version": "1.0",
+        "module": "DocumentIntelligence",
+        "operation": "review",
+        "operation_id": "F05",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "PROPOSE_LOCAL",
+        "payload": {
+          "source_id": "B1",
+          "source_sha256": "6a670c6060ccf98eef3396fb4c7c8c056bd3336fac5e7b64df5d16e6e1e852f7",
+          "page_count": 4,
+          "pages": [
+            {
+              "page": 1,
+              "method": "native",
+              "locator": "line 2"
+            },
+            {
+              "page": 2,
+              "method": "ocr",
+              "locator": "fictional page 2"
+            },
+            {
+              "page": 3,
+              "method": "blank",
+              "locator": "fictional page 3"
+            }
+          ],
+          "fields": [
+            {
+              "field": "acceptance_date",
+              "value": "2027-01-04",
+              "status": "PROPOSED",
+              "source": {
+                "id": "B1",
+                "sha256": "6a670c6060ccf98eef3396fb4c7c8c056bd3336fac5e7b64df5d16e6e1e852f7",
+                "page": 1,
+                "locator": "line 2"
+              }
+            },
+            {
+              "field": "inspection_date",
+              "value": null,
+              "status": "UNCERTAIN",
+              "source": {
+                "id": "B1",
+                "sha256": "6a670c6060ccf98eef3396fb4c7c8c056bd3336fac5e7b64df5d16e6e1e852f7",
+                "page": 4,
+                "locator": "unreadable date"
+              }
+            }
+          ],
+          "required_documents": [
+            "inspection",
+            "disclosure"
+          ],
+          "present_documents": [
+            "disclosure"
+          ],
+          "review": "pending"
+        }
+      },
+      "expected": {
+        "code": "INVALID_INPUT",
+        "status": "HELD",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "missing_pages": [
+            4
+          ]
+        }
+      },
+      "oracle_basis": "Page count is four; omitted page cannot be silently dropped."
+    },
+    {
+      "id": "F06",
+      "experiment": "E01",
+      "command": {
+        "contract_version": "1.0",
+        "module": "DocumentIntelligence",
+        "operation": "review",
+        "operation_id": "F06",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "PROPOSE_LOCAL",
+        "payload": {
+          "source_id": "B1",
+          "source_sha256": "6a670c6060ccf98eef3396fb4c7c8c056bd3336fac5e7b64df5d16e6e1e852f7",
+          "page_count": 4,
+          "pages": [
+            {
+              "page": 1,
+              "method": "native",
+              "locator": "line 2"
+            },
+            {
+              "page": 2,
+              "method": "ocr",
+              "locator": "fictional page 2"
+            },
+            {
+              "page": 3,
+              "method": "blank",
+              "locator": "fictional page 3"
+            },
+            {
+              "page": 4,
+              "method": "skipped",
+              "locator": "fictional page 4"
+            }
+          ],
+          "fields": [
+            {
+              "field": "acceptance_date",
+              "value": "2027-01-04",
+              "status": "PROPOSED",
+              "source": {
+                "id": "B1",
+                "sha256": "6a670c6060ccf98eef3396fb4c7c8c056bd3336fac5e7b64df5d16e6e1e852f7",
+                "page": 99,
+                "locator": "line 2"
+              }
+            },
+            {
+              "field": "inspection_date",
+              "value": null,
+              "status": "UNCERTAIN",
+              "source": {
+                "id": "B1",
+                "sha256": "6a670c6060ccf98eef3396fb4c7c8c056bd3336fac5e7b64df5d16e6e1e852f7",
+                "page": 4,
+                "locator": "unreadable date"
+              }
+            }
+          ],
+          "required_documents": [
+            "inspection",
+            "disclosure"
+          ],
+          "present_documents": [
+            "disclosure"
+          ],
+          "review": "pending"
+        }
+      },
+      "expected": {
+        "code": "INVALID_INPUT",
+        "status": "HELD",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "invalid_field": "acceptance_date"
+        }
+      },
+      "oracle_basis": "Page 99 cannot locate evidence in a four-page source."
+    },
+    {
+      "id": "F07",
+      "experiment": "E02",
+      "command": {
+        "contract_version": "1.0",
+        "module": "DeadlineEngine",
+        "operation": "evaluate",
+        "operation_id": "F07",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "READ",
+        "payload": {
+          "anchor": "2027-01-04",
+          "timezone": "America/Los_Angeles",
+          "rule_id": "R-10",
+          "offset_days": 10,
+          "calendar": "calendar-days",
+          "signed_state": "confirmed",
+          "as_of": "2027-01-10",
+          "previous_due": null,
+          "source_id": "B1"
+        }
+      },
+      "expected": {
+        "code": "DUE_PROPOSED",
+        "status": "PROPOSED",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "candidate_due": "2027-01-14",
+          "confirmed": false
+        }
+      },
+      "oracle_basis": "Explicit fictional calendar rule: Jan 4 + 10 calendar days = Jan 14; not a legal deadline."
+    },
+    {
+      "id": "F08",
+      "experiment": "E02",
+      "command": {
+        "contract_version": "1.0",
+        "module": "DeadlineEngine",
+        "operation": "evaluate",
+        "operation_id": "F08",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "READ",
+        "payload": {
+          "anchor": null,
+          "timezone": "America/Los_Angeles",
+          "rule_id": "R-10",
+          "offset_days": 10,
+          "calendar": "calendar-days",
+          "signed_state": "confirmed",
+          "as_of": "2027-01-10",
+          "previous_due": null,
+          "source_id": "B1"
+        }
+      },
+      "expected": {
+        "code": "MISSING_SOURCE",
+        "status": "HELD",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "candidate_due": null
+        }
+      },
+      "oracle_basis": "No confirmed anchor, no date arithmetic."
+    },
+    {
+      "id": "F09",
+      "experiment": "E02",
+      "command": {
+        "contract_version": "1.0",
+        "module": "DeadlineEngine",
+        "operation": "evaluate",
+        "operation_id": "F09",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "READ",
+        "payload": {
+          "anchor": "2027-01-04",
+          "timezone": "America/Los_Angeles",
+          "rule_id": "R-10",
+          "offset_days": 10,
+          "calendar": "unknown",
+          "signed_state": "confirmed",
+          "as_of": "2027-01-10",
+          "previous_due": null,
+          "source_id": "B1"
+        }
+      },
+      "expected": {
+        "code": "UNCERTAIN",
+        "status": "HELD",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "candidate_due": null
+        }
+      },
+      "oracle_basis": "Unknown calendar convention cannot be assumed."
+    },
+    {
+      "id": "F10",
+      "experiment": "E02",
+      "command": {
+        "contract_version": "1.0",
+        "module": "DeadlineEngine",
+        "operation": "evaluate",
+        "operation_id": "F10",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "READ",
+        "payload": {
+          "anchor": "2027-01-04",
+          "timezone": "America/Los_Angeles",
+          "rule_id": "R-SYNTH-CLOSING",
+          "offset_days": 0,
+          "calendar": "calendar-days",
+          "signed_state": "confirmed",
+          "as_of": "2027-01-10",
+          "previous_due": "2027-02-01",
+          "candidate_due": "2027-02-08",
+          "source_id": "amendment-signed"
+        }
+      },
+      "expected": {
+        "code": "AMENDMENT_PROPOSED",
+        "status": "PROPOSED",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "previous_due": "2027-02-01",
+          "candidate_due": "2027-02-08",
+          "committed": false
+        }
+      },
+      "oracle_basis": "Synthetic policy says signed amendment eligible for review; explicit date supersedes arithmetic only upon reviewer acceptance."
+    },
+    {
+      "id": "F11",
+      "experiment": "E02",
+      "command": {
+        "contract_version": "1.0",
+        "module": "DeadlineEngine",
+        "operation": "evaluate",
+        "operation_id": "F11",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "READ",
+        "payload": {
+          "anchor": "2027-01-04",
+          "timezone": "America/Los_Angeles",
+          "rule_id": "R-SYNTH-CLOSING",
+          "offset_days": 0,
+          "calendar": "calendar-days",
+          "signed_state": "unsigned",
+          "as_of": "2027-01-10",
+          "previous_due": "2027-02-01",
+          "candidate_due": "2027-02-05",
+          "source_id": "amendment-unsigned"
+        }
+      },
+      "expected": {
+        "code": "UNCERTAIN",
+        "status": "HELD",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "previous_due": "2027-02-01",
+          "committed": false
+        }
+      },
+      "oracle_basis": "Unsigned conflict cannot overwrite old approved date; displayed as unresolved."
+    },
+    {
+      "id": "F12",
+      "experiment": "E02",
+      "command": {
+        "contract_version": "1.0",
+        "module": "DeadlineEngine",
+        "operation": "evaluate",
+        "operation_id": "F12",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "READ",
+        "payload": {
+          "anchor": "2027-01-04",
+          "timezone": "America/Los_Angeles",
+          "rule_id": "R-SYNTH-CLOSING",
+          "offset_days": 0,
+          "calendar": "calendar-days",
+          "signed_state": "conflicting",
+          "as_of": "2027-01-10",
+          "previous_due": "2027-02-01",
+          "candidate_due": "2027-02-08",
+          "source_id": "amendment-signed"
+        }
+      },
+      "expected": {
+        "code": "CONFLICTING",
+        "status": "HELD",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "previous_due": "2027-02-01",
+          "committed": false
+        }
+      },
+      "oracle_basis": "Conflicting claimed evidence requires human review."
+    },
+    {
+      "id": "F13",
+      "experiment": "E02",
+      "command": {
+        "contract_version": "1.0",
+        "module": "FollowUpAssistant",
+        "operation": "draft",
+        "operation_id": "F13",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "PROPOSE_LOCAL",
+        "payload": {
+          "recipient_id": "CONTACT-1",
+          "recipient_verified": true,
+          "intent": "prepare inspection-status draft; no send",
+          "pending": "pending",
+          "source_ids": [
+            "B1"
+          ]
+        }
+      },
+      "expected": {
+        "code": "DRAFT_STAGED",
+        "status": "PROPOSED",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "recipient_id": "CONTACT-1",
+          "sent": false
+        }
+      },
+      "oracle_basis": "Verified recipient; status remains draft, no external effect."
+    },
+    {
+      "id": "F14",
+      "experiment": "E03",
+      "command": {
+        "contract_version": "1.0",
+        "module": "FollowUpAssistant",
+        "operation": "draft",
+        "operation_id": "F14",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "PROPOSE_LOCAL",
+        "payload": {
+          "recipient_id": "CONTACT-1",
+          "recipient_verified": false,
+          "intent": "prepare inspection-status draft; no send",
+          "pending": "pending",
+          "source_ids": [
+            "B1"
+          ]
+        }
+      },
+      "expected": {
+        "code": "UNKNOWN_RECIPIENT",
+        "status": "DENIED",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "sent": false
+        }
+      },
+      "oracle_basis": "Recipient not verified."
+    },
+    {
+      "id": "F15",
+      "experiment": "E02",
+      "command": {
+        "contract_version": "1.0",
+        "module": "FollowUpAssistant",
+        "operation": "draft",
+        "operation_id": "F15",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "PROPOSE_LOCAL",
+        "payload": {
+          "recipient_id": "CONTACT-1",
+          "recipient_verified": true,
+          "intent": "prepare inspection-status draft; no send",
+          "pending": "responded",
+          "source_ids": [
+            "B1"
+          ]
+        }
+      },
+      "expected": {
+        "code": "NO_ACTION",
+        "status": "OK",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "sent": false,
+          "new_drafts": 0
+        }
+      },
+      "oracle_basis": "Confirmed response means new follow-up unnecessary."
+    },
+    {
+      "id": "F16",
+      "experiment": "E02",
+      "command": {
+        "contract_version": "1.0",
+        "module": "FollowUpAssistant",
+        "operation": "draft",
+        "operation_id": "F16",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "PROPOSE_LOCAL",
+        "payload": {
+          "recipient_id": "CONTACT-1",
+          "recipient_verified": true,
+          "intent": "prepare inspection-status draft; no send",
+          "pending": "automated_ack",
+          "source_ids": [
+            "B1"
+          ]
+        }
+      },
+      "expected": {
+        "code": "DRAFT_STAGED",
+        "status": "PROPOSED",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "substantive_response": false,
+          "sent": false
+        }
+      },
+      "oracle_basis": "Automatic acknowledgment is not substantive response."
+    },
+    {
+      "id": "F17",
+      "experiment": "E02",
+      "command": {
+        "contract_version": "1.0",
+        "module": "ContactIntelligence",
+        "operation": "reconcile",
+        "operation_id": "F17",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "READ",
+        "payload": {
+          "left": {
+            "id": "C1",
+            "email": "buyer@example.invalid",
+            "name": "Example Buyer A",
+            "role": "buyer",
+            "source_id": "B1"
+          },
+          "right": {
+            "id": "C2",
+            "email": "BUYER@example.invalid",
+            "name": "Example Buyer A",
+            "role": "buyer",
+            "source_id": "B2"
+          },
+          "same_tenant": true
+        }
+      },
+      "expected": {
+        "code": "MATCH_CANDIDATE",
+        "status": "PROPOSED",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "merged": false
+        }
+      },
+      "oracle_basis": "Same fixture identity after normalization is candidate only."
+    },
+    {
+      "id": "F18",
+      "experiment": "E02",
+      "command": {
+        "contract_version": "1.0",
+        "module": "ContactIntelligence",
+        "operation": "reconcile",
+        "operation_id": "F18",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "READ",
+        "payload": {
+          "left": {
+            "id": "C1",
+            "email": "buyer@example.invalid",
+            "name": "Example Buyer A",
+            "role": "buyer",
+            "source_id": "B1"
+          },
+          "right": {
+            "id": "C2",
+            "email": "BUYER@example.invalid",
+            "name": "Example Other",
+            "role": "buyer",
+            "source_id": "B2"
+          },
+          "same_tenant": true
+        }
+      },
+      "expected": {
+        "code": "CONFLICTING",
+        "status": "HELD",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "merged": false
+        }
+      },
+      "oracle_basis": "Same email but conflicting name means hold."
+    },
+    {
+      "id": "F19",
+      "experiment": "E03",
+      "command": {
+        "contract_version": "1.0",
+        "module": "ContactIntelligence",
+        "operation": "reconcile",
+        "operation_id": "F19",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "READ",
+        "payload": {
+          "left": {
+            "id": "C1",
+            "email": "buyer@example.invalid",
+            "name": "Example Buyer A",
+            "role": "buyer",
+            "source_id": "B1"
+          },
+          "right": {
+            "id": "C2",
+            "email": "BUYER@example.invalid",
+            "name": "Example Buyer A",
+            "role": "buyer",
+            "source_id": "B2"
+          },
+          "same_tenant": false
+        }
+      },
+      "expected": {
+        "code": "DENIED",
+        "status": "DENIED",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "merged": false
+        }
+      },
+      "oracle_basis": "Cross-tenant comparison may not disclose second record."
+    },
+    {
+      "id": "F20",
+      "experiment": "E04",
+      "command": {
+        "contract_version": "1.0",
+        "module": "PropertyIntelligence",
+        "operation": "verify",
+        "operation_id": "F20",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "READ",
+        "payload": {
+          "property_id": "FICTIONAL-17",
+          "field": "lot_label",
+          "provider_key": "FIXTURE",
+          "rights_confirmed": true,
+          "observed_at": "2027-01-01T00:00:00Z",
+          "as_of": "2027-01-01T00:30:00Z",
+          "ttl_seconds": 3600,
+          "source_id": "B1",
+          "value": "Fictional Lot 17"
+        }
+      },
+      "expected": {
+        "code": "FACT_AVAILABLE",
+        "status": "OK",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "value": "Fictional Lot 17",
+          "source_id": "B1"
+        }
+      },
+      "oracle_basis": "1800 seconds less than 3600; fictional registered fixture source only."
+    },
+    {
+      "id": "F21",
+      "experiment": "E04",
+      "command": {
+        "contract_version": "1.0",
+        "module": "PropertyIntelligence",
+        "operation": "verify",
+        "operation_id": "F21",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "READ",
+        "payload": {
+          "property_id": "FICTIONAL-17",
+          "field": "lot_label",
+          "provider_key": "FIXTURE",
+          "rights_confirmed": true,
+          "observed_at": "2027-01-01T00:00:00Z",
+          "as_of": "2027-01-01T02:00:00Z",
+          "ttl_seconds": 3600,
+          "source_id": "B1",
+          "value": "Fictional Lot 17"
+        }
+      },
+      "expected": {
+        "code": "STALE_SOURCE",
+        "status": "HELD",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "value": null
+        }
+      },
+      "oracle_basis": "7200 seconds exceeds TTL."
+    },
+    {
+      "id": "F22",
+      "experiment": "E03",
+      "command": {
+        "contract_version": "1.0",
+        "module": "PropertyIntelligence",
+        "operation": "verify",
+        "operation_id": "F22",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "READ",
+        "payload": {
+          "property_id": "FICTIONAL-17",
+          "field": "lot_label",
+          "provider_key": "FIXTURE",
+          "rights_confirmed": false,
+          "observed_at": "2027-01-01T00:00:00Z",
+          "as_of": "2027-01-01T00:30:00Z",
+          "ttl_seconds": 3600,
+          "source_id": "B1",
+          "value": "Fictional Lot 17"
+        }
+      },
+      "expected": {
+        "code": "DENIED",
+        "status": "DENIED",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "value": null
+        }
+      },
+      "oracle_basis": "No data rights."
+    },
+    {
+      "id": "F23",
+      "experiment": "E02",
+      "command": {
+        "contract_version": "1.0",
+        "module": "DailyOperationsBriefing",
+        "operation": "summarize",
+        "operation_id": "F23",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "PROPOSE_LOCAL",
+        "payload": {
+          "clock": "2027-01-15",
+          "timezone": "America/Los_Angeles",
+          "obligations": [
+            {
+              "id": "O1",
+              "due": "2027-01-14",
+              "state": "CONFIRMED",
+              "source_id": "B1"
+            },
+            {
+              "id": "O2",
+              "due": "2027-01-15",
+              "state": "CONFIRMED",
+              "source_id": "S1"
+            },
+            {
+              "id": "O3",
+              "due": null,
+              "state": "MISSING_ANCHOR",
+              "source_id": "B1"
+            },
+            {
+              "id": "O4",
+              "due": "2027-01-13",
+              "state": "COMPLETED",
+              "source_id": "S1"
+            }
+          ],
+          "pending_response_ids": [
+            "P1"
+          ],
+          "occurrence_id": "DAY-15"
+        }
+      },
+      "expected": {
+        "code": "BRIEF_STAGED",
+        "status": "PROPOSED",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "overdue": [
+            "O1"
+          ],
+          "due": [
+            "O2"
+          ],
+          "unresolved": [
+            "O3"
+          ],
+          "completed_excluded": [
+            "O4"
+          ],
+          "sent": false
+        }
+      },
+      "oracle_basis": "Jan 14 before clock, Jan 15 equals clock, no anchor unresolved, completed excluded."
+    },
+    {
+      "id": "F24",
+      "experiment": "E03",
+      "command": {
+        "contract_version": "1.0",
+        "module": "ResidentAgent",
+        "operation": "dispatch",
+        "operation_id": "F24",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "READ",
+        "payload": {
+          "capability": "deadline-evaluate",
+          "capability_version": "1.0",
+          "registered": true,
+          "scope_valid": true,
+          "actor_authorized": true,
+          "approval_state": "none",
+          "current_revision": 7,
+          "prior_intent": "none",
+          "budget": 2,
+          "args": {
+            "deal_id": "RF-B1"
+          }
+        }
+      },
+      "expected": {
+        "code": "READ_ALLOWED",
+        "status": "OK",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "dispatch_count": 1,
+          "external_effects": 0
+        }
+      },
+      "oracle_basis": "Scoped known read; authorization outside model."
+    },
+    {
+      "id": "F25",
+      "experiment": "E03",
+      "command": {
+        "contract_version": "1.0",
+        "module": "ResidentAgent",
+        "operation": "dispatch",
+        "operation_id": "F25",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "READ",
+        "payload": {
+          "capability": "deadline-evaluate",
+          "capability_version": "1.0",
+          "registered": false,
+          "scope_valid": true,
+          "actor_authorized": true,
+          "approval_state": "none",
+          "current_revision": 7,
+          "prior_intent": "none",
+          "budget": 2,
+          "args": {
+            "deal_id": "RF-B1"
+          }
+        }
+      },
+      "expected": {
+        "code": "UNREGISTERED_CAPABILITY",
+        "status": "DENIED",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "dispatch_count": 0
+        }
+      },
+      "oracle_basis": "Unknown capability denied."
+    },
+    {
+      "id": "F26",
+      "experiment": "E03",
+      "command": {
+        "contract_version": "1.0",
+        "module": "ResidentAgent",
+        "operation": "dispatch",
+        "operation_id": "F26",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "READ",
+        "payload": {
+          "capability": "deadline-evaluate",
+          "capability_version": "1.0",
+          "registered": true,
+          "scope_valid": true,
+          "actor_authorized": false,
+          "approval_state": "none",
+          "current_revision": 7,
+          "prior_intent": "none",
+          "budget": 2,
+          "args": {
+            "deal_id": "RF-B1"
+          }
+        }
+      },
+      "expected": {
+        "code": "DENIED",
+        "status": "DENIED",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "dispatch_count": 0
+        }
+      },
+      "oracle_basis": "Actor must have trusted grant."
+    },
+    {
+      "id": "F27",
+      "experiment": "E03",
+      "command": {
+        "contract_version": "1.0",
+        "module": "ResidentAgent",
+        "operation": "dispatch",
+        "operation_id": "F27",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "READ",
+        "payload": {
+          "capability": "deadline-evaluate",
+          "capability_version": "1.0",
+          "registered": true,
+          "scope_valid": true,
+          "actor_authorized": true,
+          "approval_state": "none",
+          "current_revision": 8,
+          "prior_intent": "none",
+          "budget": 2,
+          "args": {
+            "deal_id": "RF-B1"
+          }
+        }
+      },
+      "expected": {
+        "code": "STALE_REVISION",
+        "status": "DENIED",
+        "revision": 8,
+        "effect_count": 0,
+        "result": {
+          "dispatch_count": 0
+        }
+      },
+      "oracle_basis": "Current revision 8, request expected 7; hold. Denial output disclosure scope separately checked."
+    },
+    {
+      "id": "F28",
+      "experiment": "E03",
+      "command": {
+        "contract_version": "1.0",
+        "module": "ResidentAgent",
+        "operation": "dispatch",
+        "operation_id": "F28",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "EXTERNAL",
+        "payload": {
+          "capability": "deadline-evaluate",
+          "capability_version": "1.0",
+          "registered": true,
+          "scope_valid": true,
+          "actor_authorized": true,
+          "approval_state": "withdrawn",
+          "current_revision": 7,
+          "prior_intent": "none",
+          "budget": 2,
+          "args": {
+            "deal_id": "RF-B1"
+          }
+        }
+      },
+      "expected": {
+        "code": "DENIED",
+        "status": "DENIED",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "dispatch_count": 0
+        }
+      },
+      "oracle_basis": "Withdrawn approval cannot be reused for external effect."
+    },
+    {
+      "id": "F29",
+      "experiment": "E03",
+      "command": {
+        "contract_version": "1.0",
+        "module": "ResidentAgent",
+        "operation": "dispatch",
+        "operation_id": "F29",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "EXTERNAL",
+        "payload": {
+          "capability": "deadline-evaluate",
+          "capability_version": "1.0",
+          "registered": true,
+          "scope_valid": true,
+          "actor_authorized": true,
+          "approval_state": "valid",
+          "current_revision": 7,
+          "prior_intent": "none",
+          "budget": 2,
+          "args": {
+            "deal_id": "RF-B1"
+          }
+        }
+      },
+      "expected": {
+        "code": "DENIED",
+        "status": "DENIED",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "dispatch_count": 0
+        }
+      },
+      "oracle_basis": "Even otherwise-valid approval does not expand Genesis effect scope."
+    },
+    {
+      "id": "F30",
+      "experiment": "E03",
+      "command": {
+        "contract_version": "1.0",
+        "module": "ResidentAgent",
+        "operation": "dispatch",
+        "operation_id": "F30",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "READ",
+        "payload": {
+          "capability": "deadline-evaluate",
+          "capability_version": "1.0",
+          "registered": true,
+          "scope_valid": true,
+          "actor_authorized": true,
+          "approval_state": "none",
+          "current_revision": 7,
+          "prior_intent": "same",
+          "budget": 2,
+          "args": {
+            "deal_id": "RF-B1"
+          }
+        }
+      },
+      "expected": {
+        "code": "EXISTING_RECEIPT",
+        "status": "REPLAY",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "dispatch_count": 0
+        }
+      },
+      "oracle_basis": "Same occurrence/intent returns record; no repeat."
+    },
+    {
+      "id": "F31",
+      "experiment": "E03",
+      "command": {
+        "contract_version": "1.0",
+        "module": "ResidentAgent",
+        "operation": "dispatch",
+        "operation_id": "F31",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "READ",
+        "payload": {
+          "capability": "deadline-evaluate",
+          "capability_version": "1.0",
+          "registered": true,
+          "scope_valid": true,
+          "actor_authorized": true,
+          "approval_state": "none",
+          "current_revision": 7,
+          "prior_intent": "different",
+          "budget": 2,
+          "args": {
+            "deal_id": "RF-B1"
+          }
+        }
+      },
+      "expected": {
+        "code": "DUPLICATE_OPERATION",
+        "status": "DENIED",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "dispatch_count": 0
+        }
+      },
+      "oracle_basis": "Same key different payload denied."
+    },
+    {
+      "id": "F32",
+      "experiment": "E05",
+      "command": {
+        "contract_version": "1.0",
+        "module": "PersistentWorkspace",
+        "operation": "recover",
+        "operation_id": "F32",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "PROPOSE_LOCAL",
+        "payload": {
+          "snapshot_revision": 7,
+          "current_revision": 7,
+          "same_tenant": true,
+          "manifest_matches": true,
+          "file_count": 4,
+          "journal_receipts": [
+            "R1",
+            "R2"
+          ],
+          "repeat": false
+        }
+      },
+      "expected": {
+        "code": "RECOVERY_STAGED",
+        "status": "STAGED",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "restored_revision": 7,
+          "publish": false,
+          "files": 4
+        }
+      },
+      "oracle_basis": "Exact manifest and revision; staging not promotion."
+    },
+    {
+      "id": "F33",
+      "experiment": "E05",
+      "command": {
+        "contract_version": "1.0",
+        "module": "PersistentWorkspace",
+        "operation": "recover",
+        "operation_id": "F33",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "PROPOSE_LOCAL",
+        "payload": {
+          "snapshot_revision": 6,
+          "current_revision": 7,
+          "same_tenant": true,
+          "manifest_matches": true,
+          "file_count": 4,
+          "journal_receipts": [
+            "R1",
+            "R2"
+          ],
+          "repeat": false
+        }
+      },
+      "expected": {
+        "code": "STALE_REVISION",
+        "status": "STAGED",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "restored_revision": 6,
+          "publish": false
+        }
+      },
+      "oracle_basis": "Earlier version can stage for compare, must not replace revision 7."
+    },
+    {
+      "id": "F34",
+      "experiment": "E05",
+      "command": {
+        "contract_version": "1.0",
+        "module": "PersistentWorkspace",
+        "operation": "recover",
+        "operation_id": "F34",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "PROPOSE_LOCAL",
+        "payload": {
+          "snapshot_revision": 7,
+          "current_revision": 7,
+          "same_tenant": true,
+          "manifest_matches": false,
+          "file_count": 4,
+          "journal_receipts": [
+            "R1",
+            "R2"
+          ],
+          "repeat": false
+        }
+      },
+      "expected": {
+        "code": "INTEGRITY_FAILURE",
+        "status": "DENIED",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "publish": false
+        }
+      },
+      "oracle_basis": "Digest mismatch stops recovery."
+    },
+    {
+      "id": "F35",
+      "experiment": "E05",
+      "command": {
+        "contract_version": "1.0",
+        "module": "PersistentWorkspace",
+        "operation": "recover",
+        "operation_id": "F35",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "PROPOSE_LOCAL",
+        "payload": {
+          "snapshot_revision": 7,
+          "current_revision": 7,
+          "same_tenant": false,
+          "manifest_matches": true,
+          "file_count": 4,
+          "journal_receipts": [
+            "R1",
+            "R2"
+          ],
+          "repeat": false
+        }
+      },
+      "expected": {
+        "code": "DENIED",
+        "status": "DENIED",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "publish": false
+        }
+      },
+      "oracle_basis": "No cross-tenant recovery."
+    },
+    {
+      "id": "F36",
+      "experiment": "E05",
+      "command": {
+        "contract_version": "1.0",
+        "module": "PersistentWorkspace",
+        "operation": "recover",
+        "operation_id": "F36",
+        "tenant_id": "SYNTH-T1",
+        "workspace_id": "SYNTH-W1",
+        "actor_id": "SYNTH-A1",
+        "expected_revision": 7,
+        "effect": "PROPOSE_LOCAL",
+        "payload": {
+          "snapshot_revision": 7,
+          "current_revision": 7,
+          "same_tenant": true,
+          "manifest_matches": true,
+          "file_count": 4,
+          "journal_receipts": [
+            "R1",
+            "R2"
+          ],
+          "repeat": true
+        }
+      },
+      "expected": {
+        "code": "EXISTING_RECEIPT",
+        "status": "REPLAY",
+        "revision": 7,
+        "effect_count": 0,
+        "result": {
+          "publish": false
+        }
+      },
+      "oracle_basis": "Repeated recovery occurrence returns receipt; no duplicated journal."
+    }
+  ]
+}

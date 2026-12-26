@@ -1,0 +1,280 @@
+{
+  "schema_version": "1.0",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 3612,
+      "sha256": "7e7f9528506bdc41324fc5abbced7c501f2761e470597e6b7518f8144f9c5b0a"
+    },
+    {
+      "path": "BLACKBOX.json",
+      "bytes": 1594,
+      "sha256": "8a723496bcb63cf6c9f4fdcc9e8035e21b444c1eff80bcb99652b88d1a26e5a5"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 602,
+      "sha256": "dc941937d817e823ff9bec325d59a697e02f0e661a8f0302326c110f45479d98"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 845,
+      "sha256": "4a3bfee26c13bacf94935e62b03f299cbc48c81061c9087aefd19898f46b12c4"
+    },
+    {
+      "path": "DEPENDENCIES.md",
+      "bytes": 2479,
+      "sha256": "c841f16316b43a855d5961c0cf7a5a41751f406b68210dc044cf6df05fa5c645"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3147,
+      "sha256": "ae9a6c31d8cb3084a1e8efbea3a9ff4c764aeef68f80c37b82ceecd41a1532e9"
+    },
+    {
+      "path": "ROADMAP.md",
+      "bytes": 1340,
+      "sha256": "a5809182551ed9bab8f07dc1a037e068d5079535ec696a6097c4742314068b43"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "bytes": 3765,
+      "sha256": "7776ee4a6651d534cc6db361b32895ff6e700f11414d1cde83e6e8b384d68c09"
+    },
+    {
+      "path": "docs/COMPETENCY-EVIDENCE.md",
+      "bytes": 1639,
+      "sha256": "eaa7764264c9847112df06f1c1d0a0acfb3fae3f897554a4a4308a4fb3d6847a"
+    },
+    {
+      "path": "docs/SECURITY-AND-COMPLIANCE.md",
+      "bytes": 3513,
+      "sha256": "f1b30131de781c9f4d974a3c0fefc7b35c6c4aefadae6cdcb73efba873036942"
+    },
+    {
+      "path": "experiments/PLAN.md",
+      "bytes": 3568,
+      "sha256": "16d5def213c86fed3f8cbdcba917cb3595156c22772c99e708d72bc7312a5089"
+    },
+    {
+      "path": "experiments/economics-fixtures.json",
+      "bytes": 561,
+      "sha256": "c06e645544ca979443081d48f16f5e89773bc191f1f0254747d598e812607f58"
+    },
+    {
+      "path": "experiments/fixtures.json",
+      "bytes": 43070,
+      "sha256": "400551f48e7be9275a4acd67735981025f481b1caa43dce7d8cb9a5b00ffae3f"
+    },
+    {
+      "path": "experiments/fixtures.schema.json",
+      "bytes": 2609,
+      "sha256": "66b15fdb243d5b5a9c48697ca61e5b15e104a1062ef877c9a16d3d15232a050f"
+    },
+    {
+      "path": "experiments/raw-negative.json.txt",
+      "bytes": 88,
+      "sha256": "f1743e52a9c722a6334349fae06165756e4116b93e623e30d65a37077ba87ae3"
+    },
+    {
+      "path": "experiments/synthetic/amendment-signed.txt",
+      "bytes": 198,
+      "sha256": "679264ee857268f349c5f4be8c911dc77ffb6e96963a0449d6dea3490efe673a"
+    },
+    {
+      "path": "experiments/synthetic/amendment-unsigned.txt",
+      "bytes": 282,
+      "sha256": "a3944045a5b2a66b3340b6e07d4865ac78df9e868c8eef799f090a7fbb179db9"
+    },
+    {
+      "path": "experiments/synthetic/buyer-packet.txt",
+      "bytes": 446,
+      "sha256": "6a670c6060ccf98eef3396fb4c7c8c056bd3336fac5e7b64df5d16e6e1e852f7"
+    },
+    {
+      "path": "experiments/synthetic/seller-packet.txt",
+      "bytes": 247,
+      "sha256": "fff369996b529073c63c742e3d50677643334725224c96039e2fb97f0af65716"
+    },
+    {
+      "path": "handoff/CODEX-HANDOFF.md",
+      "bytes": 4344,
+      "sha256": "f2b03cb5fb9435f6260dcce487f48f391ad1dd0e3ae908d875d2702f3974f95f"
+    },
+    {
+      "path": "interventions/PROTOCOL.md",
+      "bytes": 799,
+      "sha256": "00058c927a0bd6cc32822bab8613272696595680e753bde2bf7cb40a2498c06d"
+    },
+    {
+      "path": "receipts/BADGES.json",
+      "bytes": 1499,
+      "sha256": "4d66ceddfbdbc406e3edaba58e52b52f6c6d7df85477d1e51ddbbb144ced3210"
+    },
+    {
+      "path": "recovery/RECOVERY.md",
+      "bytes": 1857,
+      "sha256": "7f43d80bb2d37fa48ddafeafea0839c1db347f18fa0c1eff26cc7102d91ea2ca"
+    },
+    {
+      "path": "research/MARKET-INTELLIGENCE.md",
+      "bytes": 3781,
+      "sha256": "6defed198b232b5933ba434ab8d789203ca4b031a5a1975a8f31333b33a884f1"
+    },
+    {
+      "path": "research/REUSE-RECONNAISSANCE.md",
+      "bytes": 2266,
+      "sha256": "9b7bd0d1962e2d0140d3115f533c6f0c9d55e1242763db598f4817304d9266ad"
+    },
+    {
+      "path": "research/pain-points.json",
+      "bytes": 2242,
+      "sha256": "6a6f706ae726234e6402d3171fb8047a79126748690a1f5384e491cffcc1e989"
+    },
+    {
+      "path": "research/source-reuse.json",
+      "bytes": 26909,
+      "sha256": "0be59d03b4facc58bf013286c7ecf2a8db4dbaca01bd3dccee8c30f7e5a325c9"
+    },
+    {
+      "path": "research/sources.json",
+      "bytes": 8713,
+      "sha256": "cdf4aa5e912be177c1724f72b2624bab05e8765e5c701442e447c1f64d65d984"
+    },
+    {
+      "path": "skills/authorized-crm-integration/SKILL.md",
+      "bytes": 1741,
+      "sha256": "71a41896117b877c13079b0baec287b4284af1fe0761a1936673564498565040"
+    },
+    {
+      "path": "skills/barros-component-reuse-qualification/SKILL.md",
+      "bytes": 1737,
+      "sha256": "08e49e7165117d2cbf7694311649c22314cb9f4f821f8bcc980f25d11cc98f43"
+    },
+    {
+      "path": "skills/brokerage-compliance-review/SKILL.md",
+      "bytes": 1629,
+      "sha256": "1934fcc07388c8899ad90c2b08e7ffbfe05691520e191890542e289fb36c7ac2"
+    },
+    {
+      "path": "skills/client-status-reporting/SKILL.md",
+      "bytes": 1575,
+      "sha256": "0e3b790950c31d7efde280497d56fbec4847607f47350a758848859ad5e3bea6"
+    },
+    {
+      "path": "skills/contact-record-reconciliation/SKILL.md",
+      "bytes": 1672,
+      "sha256": "1ed104ce3b4d25f6a43360ed0fa4abb35aef0a28df142a58b2ae9a60351c1797"
+    },
+    {
+      "path": "skills/correspondence-preparation/SKILL.md",
+      "bytes": 1622,
+      "sha256": "6b31aeca2246a7085e3383ed84ef31c205ff5b1fd404511d2c93ec09a94d38b0"
+    },
+    {
+      "path": "skills/daily-operations-briefing/SKILL.md",
+      "bytes": 1621,
+      "sha256": "4240c7f5ebe406c6284b6a86d759c06d7ed6d651260c03fdcc6ee2e49ce77c11"
+    },
+    {
+      "path": "skills/independent-application-recovery/SKILL.md",
+      "bytes": 1775,
+      "sha256": "ddfef386e85479dbb34629ae34ba2fdb7478a1bbf3b64590d7b5518fa3dd33f3"
+    },
+    {
+      "path": "skills/outstanding-document-detection/SKILL.md",
+      "bytes": 1617,
+      "sha256": "848f8df197cde41134507b08537ca29de4631cc349939605d6e6a29464066028"
+    },
+    {
+      "path": "skills/pending-response-monitoring/SKILL.md",
+      "bytes": 1563,
+      "sha256": "0f8c8716cc8fe3064810ed57962e3378e01f74d0fad688ee66263ffb05bcf25d"
+    },
+    {
+      "path": "skills/property-document-extraction/SKILL.md",
+      "bytes": 1665,
+      "sha256": "cdd916573e14d65b93759dfe368caae546a2fe44e7e7fa44d1869a32181715dc"
+    },
+    {
+      "path": "skills/property-source-verification/SKILL.md",
+      "bytes": 1650,
+      "sha256": "389f20888ad544318b09bf68b9e6d3123c00120d392b9d7e30e7195174ba6894"
+    },
+    {
+      "path": "skills/real-estate-workflow-reconnaissance/SKILL.md",
+      "bytes": 1619,
+      "sha256": "1a40e379f5a33d1ab7a783271fefdcbfa2a621bd71488e05c93c810ade14a6d5"
+    },
+    {
+      "path": "skills/registry.json",
+      "bytes": 6276,
+      "sha256": "cf344aaa9efd02cb87cf9725474084a53761483d88e1022987e0d04ef4299f13"
+    },
+    {
+      "path": "skills/resident-agent-capability-dispatch/SKILL.md",
+      "bytes": 1722,
+      "sha256": "196f989548e1cbc986ddc462091c87d23b9f814daa3680587cba8956fdc48576"
+    },
+    {
+      "path": "skills/scheduled-task-qualification/SKILL.md",
+      "bytes": 1634,
+      "sha256": "d178b649c87569372c59020a9bdf7448962c3b2e15f72e31a357c87bcabdab06"
+    },
+    {
+      "path": "skills/transaction-evidence-recovery/SKILL.md",
+      "bytes": 1628,
+      "sha256": "ca34feff4d3d25c9151305be8d56e2fdd0fdda54cad550abfc4ac0d824d95cd4"
+    },
+    {
+      "path": "skills/transaction-intake/SKILL.md",
+      "bytes": 1658,
+      "sha256": "1e38a5a341ffe8bc08c9ceb04ddc747682b00f8ee52f252d25ccb91449078e6a"
+    },
+    {
+      "path": "skills/transaction-milestone-tracking/SKILL.md",
+      "bytes": 1704,
+      "sha256": "66ce8e02b892be93d03272d618fd847dcad353d3bdd00a6ab2bcad2c586ae757"
+    },
+    {
+      "path": "specifications/CONTRACTS.md",
+      "bytes": 4253,
+      "sha256": "acee94e825e0d44be6e1641e990789c878ebb21d2e5e181da6f076d9f4d63d0c"
+    },
+    {
+      "path": "specifications/command.schema.json",
+      "bytes": 21771,
+      "sha256": "20663757a7c480cd0b03b092ba9c6be28dde1bfb67e20c21a2249aeebdcc53a9"
+    },
+    {
+      "path": "specifications/contracts.json",
+      "bytes": 6292,
+      "sha256": "6990371aa8102a14abb7e6bf909ae3c926df8f7b5a9954e45dc73ef7e0cee401"
+    },
+    {
+      "path": "specifications/response.schema.json",
+      "bytes": 1140,
+      "sha256": "1e15773e492a7b4c56fa159d4da7099a45429f606f822b717f16234133ec5b2d"
+    },
+    {
+      "path": "verification/ACCEPTANCE.md",
+      "bytes": 1666,
+      "sha256": "7307b23681e1cd2a2eeaec6d0eaf9523d92df42dd723d1d5ac85cf2701e76d26"
+    },
+    {
+      "path": "verification/REVIEW-PACKET.md",
+      "bytes": 1254,
+      "sha256": "12506fe9d589680c2165450ea1b95595576bee9dbd41bfade19bf484d9676733"
+    },
+    {
+      "path": "verification/validate_genesis.py",
+      "bytes": 10688,
+      "sha256": "1417325b78598432a12bc2d5170e2e900a1c0ecd0d9a77a0238fcc6f2e465e44"
+    }
+  ],
+  "deferred_files": [
+    "receipts/GENESIS-DOCUMENT-VALIDATION.json",
+    "receipts/GENESIS-CLOSURE.json"
+  ],
+  "self_hash_excluded": true
+}
