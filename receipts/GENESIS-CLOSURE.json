@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "work_order": "BRS-REALTY-GENESIS-001",
+  "version": "0.0.1",
+  "checked_at": "2026-12-26T03:54:36.628014+00:00",
+  "verified_content_commit": "124148118dc2f1967ac81bbae3e23733c3a9bc2e",
+  "fresh_public_checkout_exact": true,
+  "files_compared": 56,
+  "manifest_sha256": "ff6bdd0fa9d0ad486b742a752016f359f71cd5bf409f5ea77481e1e27167dfa8",
+  "blackbox_sha256": "8a723496bcb63cf6c9f4fdcc9e8035e21b444c1eff80bcb99652b88d1a26e5a5",
+  "prepublication_validation": {
+    "result": "PASS",
+    "mode": "prepublication",
+    "checked": {
+      "payload_files_hashed": 54,
+      "json_files": 14,
+      "internal_links": 126,
+      "skills": 18,
+      "market_sources": 19,
+      "public_reuse_rows": 13,
+      "public_pinned_path_observations": 66,
+      "fixture_commands": 36,
+      "oracle_sanity_checks": 6,
+      "badges_verified": 5,
+      "total_files": 56
+    },
+    "errors": [],
+    "application_runs": 0
+  },
+  "negative_control_rejected": true,
+  "negative_control": "Strict validator rejected missing GENESIS-CLOSURE.json on recovered corrected content commit",
+  "correction_history": "Initial local receipt was written directly into its validation tree, exposing an empty JSON file and yielding a failed receipt in initial content commit 20cba07996ca7ac423845f7f1fef9e71dc74da4a. Strict closure check caught this. Corrected by writing validation output outside tree, copying only after successful validation, publishing a corrected receipt and repeating fresh clone/byte comparison.",
+  "application_runs": 0,
+  "codex_invocations": 0,
+  "independent_acceptance": "PENDING",
+  "limitations": "Content commit and byte equality verified before adding this receipt; final containing commit is identified and independently recovered in external closure, not self-referential."
+}
