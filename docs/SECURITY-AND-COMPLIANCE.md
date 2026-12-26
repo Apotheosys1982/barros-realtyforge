@@ -1,3 +1,9 @@
+# Evaluated boundary
+
+Loopback static assets, local IndexedDB, no backend credentials. Anyone controlling this profile can read or modify data. Only rights-cleared fictional records and own trusted exports. Unencrypted original bytes and snapshots must stay private. Content and hashes are checked but snapshots are unsigned. Date detection, unsigned markers and reviewer choices do not verify legal effect. The earlier risk table lists objectives. See [actual checks](../verification/PHASE-I.md).
+
+---
+
 # Security, privacy and brokerage review boundaries
 
 Not legal advice or compliance certification. [Research sources M11–M16](../research/sources.json) identify statutory and regulator references. California DRE's March 2026 advisory calls for licensed supervision of AI-assisted activities; other states and brokerage policies differ. A qualified broker/legal reviewer must establish permitted activity and rules before any real data. Fair housing is a minimum system boundary.

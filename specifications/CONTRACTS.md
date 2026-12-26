@@ -1,3 +1,9 @@
+# Phase I implementation
+
+[evaluation.json](evaluation.json) maps the nine modules to exercised surfaces. src/protocol.js is the synthetic experiment boundary. It cannot authorize writes. Operational local intents in src/workspace.js have their own strict envelope, approval and receipt path. The v1 wire format has no production endpoint. See [architecture](../docs/ARCHITECTURE.md).
+
+---
+
 # Domain contracts v1.0 · research specification
 
 The [machine contract catalog](contracts.json), [command schema](command.schema.json), [response schema](response.schema.json) and [fixture schema](../experiments/fixtures.schema.json) define the initial protocol. All are proposed. The executable implementation must be separately authorized and qualify each contract on fresh input. No engine exists here.

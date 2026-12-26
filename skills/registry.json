@@ -1,204 +1,241 @@
 {
   "schema_version": "1.0",
-  "status": "PROCEDURAL_SPECIFICATIONS_ONLY",
+  "status": "PHASE_I_SCOPE_MAPPING",
   "skills": [
     {
       "id": "RF-S01",
       "name": "RealEstateWorkflowReconnaissance",
       "path": "skills/real-estate-workflow-reconnaissance/SKILL.md",
-      "status": "proposed-procedure",
+      "status": "deferred",
       "installed": false,
       "executed": false,
       "qualified": false,
       "independently_accepted": false,
-      "reference": "research/MARKET-INTELLIGENCE.md"
+      "reference": "research/MARKET-INTELLIGENCE.md",
+      "phaseI": "Research retained. No new buyer study.",
+      "proof": null
     },
     {
       "id": "RF-S02",
       "name": "BARROSComponentReuseQualification",
       "path": "skills/barros-component-reuse-qualification/SKILL.md",
-      "status": "proposed-procedure",
+      "status": "partial",
       "installed": false,
-      "executed": false,
+      "executed": true,
       "qualified": false,
       "independently_accepted": false,
-      "reference": "research/source-reuse.json"
+      "reference": "research/source-reuse.json",
+      "phaseI": "Reader and CCR exercised directly. No commercial timing baseline.",
+      "proof": "verification/PHASE-I.md"
     },
     {
       "id": "RF-S03",
       "name": "TransactionIntake",
       "path": "skills/transaction-intake/SKILL.md",
-      "status": "proposed-procedure",
+      "status": "lab-exercised",
       "installed": false,
-      "executed": false,
+      "executed": true,
       "qualified": false,
       "independently_accepted": false,
-      "reference": "specifications/CONTRACTS.md"
+      "reference": "specifications/CONTRACTS.md",
+      "phaseI": "Fresh synthetic buyer and seller records. Original hashes checked.",
+      "proof": "verification/PHASE-I.md"
     },
     {
       "id": "RF-S04",
       "name": "PropertyDocumentExtraction",
       "path": "skills/property-document-extraction/SKILL.md",
-      "status": "proposed-procedure",
+      "status": "partial",
       "installed": false,
-      "executed": false,
+      "executed": true,
       "qualified": false,
       "independently_accepted": false,
-      "reference": "docs/SECURITY-AND-COMPLIANCE.md"
+      "reference": "docs/SECURITY-AND-COMPLIANCE.md",
+      "phaseI": "Mixed native and OCR pages. English dates only.",
+      "proof": "verification/PHASE-I.md"
     },
     {
       "id": "RF-S05",
       "name": "TransactionMilestoneTracking",
       "path": "skills/transaction-milestone-tracking/SKILL.md",
-      "status": "proposed-procedure",
+      "status": "lab-exercised",
       "installed": false,
-      "executed": false,
+      "executed": true,
       "qualified": false,
       "independently_accepted": false,
-      "reference": "specifications/CONTRACTS.md"
+      "reference": "specifications/CONTRACTS.md",
+      "phaseI": "R-10, closing and approved amendment changes only.",
+      "proof": "verification/PHASE-I.md"
     },
     {
       "id": "RF-S06",
       "name": "OutstandingDocumentDetection",
       "path": "skills/outstanding-document-detection/SKILL.md",
-      "status": "proposed-procedure",
+      "status": "partial",
       "installed": false,
-      "executed": false,
+      "executed": true,
       "qualified": false,
       "independently_accepted": false,
-      "reference": "research/pain-points.json"
+      "reference": "research/pain-points.json",
+      "phaseI": "Checklist gaps and pending records. Operator selects category.",
+      "proof": "verification/PHASE-I.md"
     },
     {
       "id": "RF-S07",
       "name": "CorrespondencePreparation",
       "path": "skills/correspondence-preparation/SKILL.md",
-      "status": "proposed-procedure",
+      "status": "partial",
       "installed": false,
-      "executed": false,
+      "executed": true,
       "qualified": false,
       "independently_accepted": false,
-      "reference": "docs/SECURITY-AND-COMPLIANCE.md"
+      "reference": "docs/SECURITY-AND-COMPLIANCE.md",
+      "phaseI": "Draft, duplicate and suppression controls. No delivery.",
+      "proof": "verification/PHASE-I.md"
     },
     {
       "id": "RF-S08",
       "name": "PendingResponseMonitoring",
       "path": "skills/pending-response-monitoring/SKILL.md",
-      "status": "proposed-procedure",
+      "status": "partial",
       "installed": false,
-      "executed": false,
+      "executed": true,
       "qualified": false,
       "independently_accepted": false,
-      "reference": "specifications/CONTRACTS.md"
+      "reference": "specifications/CONTRACTS.md",
+      "phaseI": "Manual reply recording. Mailbox observation excluded.",
+      "proof": "verification/PHASE-I.md"
     },
     {
       "id": "RF-S09",
       "name": "ContactRecordReconciliation",
       "path": "skills/contact-record-reconciliation/SKILL.md",
-      "status": "proposed-procedure",
+      "status": "partial",
       "installed": false,
-      "executed": false,
+      "executed": true,
       "qualified": false,
       "independently_accepted": false,
-      "reference": "docs/SECURITY-AND-COMPLIANCE.md"
+      "reference": "docs/SECURITY-AND-COMPLIANCE.md",
+      "phaseI": "Email candidate detection and reviewed edits. No automatic merge.",
+      "proof": "verification/PHASE-I.md"
     },
     {
       "id": "RF-S10",
       "name": "PropertySourceVerification",
       "path": "skills/property-source-verification/SKILL.md",
-      "status": "proposed-procedure",
+      "status": "partial",
       "installed": false,
-      "executed": false,
+      "executed": true,
       "qualified": false,
       "independently_accepted": false,
-      "reference": "research/sources.json"
+      "reference": "research/sources.json",
+      "phaseI": "Manual sources and synthetic TTL contract only.",
+      "proof": "verification/PHASE-I.md"
     },
     {
       "id": "RF-S11",
       "name": "ClientStatusReporting",
       "path": "skills/client-status-reporting/SKILL.md",
-      "status": "proposed-procedure",
+      "status": "partial",
       "installed": false,
-      "executed": false,
+      "executed": true,
       "qualified": false,
       "independently_accepted": false,
-      "reference": "specifications/CONTRACTS.md"
+      "reference": "specifications/CONTRACTS.md",
+      "phaseI": "Status proposal and review. No transmission.",
+      "proof": "verification/PHASE-I.md"
     },
     {
       "id": "RF-S12",
       "name": "BrokerageComplianceReview",
       "path": "skills/brokerage-compliance-review/SKILL.md",
-      "status": "proposed-procedure",
+      "status": "deferred",
       "installed": false,
       "executed": false,
       "qualified": false,
       "independently_accepted": false,
-      "reference": "docs/SECURITY-AND-COMPLIANCE.md"
+      "reference": "docs/SECURITY-AND-COMPLIANCE.md",
+      "phaseI": "No licensed compliance signoff.",
+      "proof": null
     },
     {
       "id": "RF-S13",
       "name": "DailyOperationsBriefing",
       "path": "skills/daily-operations-briefing/SKILL.md",
-      "status": "proposed-procedure",
+      "status": "partial",
       "installed": false,
-      "executed": false,
+      "executed": true,
       "qualified": false,
       "independently_accepted": false,
-      "reference": "specifications/CONTRACTS.md"
+      "reference": "specifications/CONTRACTS.md",
+      "phaseI": "On-demand briefing. Recurrence excluded.",
+      "proof": "verification/PHASE-I.md"
     },
     {
       "id": "RF-S14",
       "name": "AuthorizedCRMIntegration",
       "path": "skills/authorized-crm-integration/SKILL.md",
-      "status": "proposed-procedure",
+      "status": "deferred",
       "installed": false,
       "executed": false,
       "qualified": false,
       "independently_accepted": false,
-      "reference": "DEPENDENCIES.md"
+      "reference": "DEPENDENCIES.md",
+      "phaseI": "No connector or real credentials.",
+      "proof": null
     },
     {
       "id": "RF-S15",
       "name": "TransactionEvidenceRecovery",
       "path": "skills/transaction-evidence-recovery/SKILL.md",
-      "status": "proposed-procedure",
+      "status": "lab-exercised",
       "installed": false,
-      "executed": false,
+      "executed": true,
       "qualified": false,
       "independently_accepted": false,
-      "reference": "recovery/RECOVERY.md"
+      "reference": "recovery/RECOVERY.md",
+      "phaseI": "Digest and journal replay, stale staging, independent copy.",
+      "proof": "verification/PHASE-I.md"
     },
     {
       "id": "RF-S16",
       "name": "ResidentAgentCapabilityDispatch",
       "path": "skills/resident-agent-capability-dispatch/SKILL.md",
-      "status": "proposed-procedure",
+      "status": "lab-exercised",
       "installed": false,
-      "executed": false,
+      "executed": true,
       "qualified": false,
       "independently_accepted": false,
-      "reference": "docs/ARCHITECTURE.md"
+      "reference": "docs/ARCHITECTURE.md",
+      "phaseI": "Actual deterministic CCR graph, reviewed effects separate.",
+      "proof": "verification/PHASE-I.md"
     },
     {
       "id": "RF-S17",
       "name": "ScheduledTaskQualification",
       "path": "skills/scheduled-task-qualification/SKILL.md",
-      "status": "proposed-procedure",
+      "status": "deferred",
       "installed": false,
       "executed": false,
       "qualified": false,
       "independently_accepted": false,
-      "reference": "docs/ARCHITECTURE.md"
+      "reference": "docs/ARCHITECTURE.md",
+      "phaseI": "No scheduler.",
+      "proof": null
     },
     {
       "id": "RF-S18",
       "name": "IndependentApplicationRecovery",
       "path": "skills/independent-application-recovery/SKILL.md",
-      "status": "proposed-procedure",
+      "status": "lab-exercised",
       "installed": false,
-      "executed": false,
+      "executed": true,
       "qualified": false,
       "independently_accepted": false,
-      "reference": "verification/ACCEPTANCE.md"
+      "reference": "verification/ACCEPTANCE.md",
+      "phaseI": "Independent local bundle and offline npm cache, no clean machine.",
+      "proof": "verification/PHASE-I.md"
     }
-  ]
+  ],
+  "evaluation": "0.1.0-rc.1"
 }

@@ -1,23 +1,36 @@
 # BARROS RealtyForge
-[![Genesis](https://img.shields.io/badge/Genesis-v0.0.1-28465b?style=flat-square)](CHANGELOG.md)
-[![Research](https://img.shields.io/badge/Status-research-63736e?style=flat-square)](research/MARKET-INTELLIGENCE.md)
-[![Skills](https://img.shields.io/badge/Skills-18%20specified-35685c?style=flat-square)](skills/registry.json)
-[![Architecture](https://img.shields.io/badge/BARROS-reuse%20first-334b59?style=flat-square)](docs/ARCHITECTURE.md)
-[![Qualification](https://img.shields.io/badge/Implementation-not%20qualified-ab7045?style=flat-square)](verification/ACCEPTANCE.md)
 
-**AI-native real estate operations · transaction coordination · document intelligence · governed agent execution**
+[![RealtyForge v0.1.0-rc.1](docs/surface/release.svg)](https://github.com/Apotheosys1982/barros-realtyforge/releases/tag/v0.1.0-rc.1) · [**Open the live workspace**](https://barros-realtyforge.netlify.app/) · [Mobile view](docs/surface/mobile.webp) · [Verification](docs/surface/BLACKBOX.json)
 
-Genesis v0.0.1 is a research and engineering-preparation repository. It specifies a domain-specific assembly of reusable BARROS components and original real-estate workflows, not a production application, MLS service, CRM replacement or legal/contractual decision system. No agent has installed or exercised these skills; no application, buyer validation, measured savings, live integration, independent technical acceptance or security qualification exists. Independent simulated-council acceptance is reserved for the operator's subsequent review.
+Open a fictional transaction, review source-linked dates and spot missing records in the daily briefing. A conflicting amendment stays on hold until you review it.
 
-**Proposed first demonstration:** an operator imports a fictional packet; the workspace indexes pages, proposes extracted fields with source evidence, flags a missing document and conflicting dates, retains earlier approved state, and produces a review-only status brief. No model or mailbox required. A signed synthetic amendment can propose a change; an unsigned conflicting draft cannot silently overwrite it. Only a human with the appropriate role can confirm. Then compare actual adaptation and review effort.
+![RealtyForge public view](docs/surface/desktop.webp)
 
-## Start here
-1. [AGENTS.md](AGENTS.md) — canonical operating contract and authority.
-2. [Market intelligence](research/MARKET-INTELLIGENCE.md) · [sources](research/sources.json) · [pain-point matrix](research/pain-points.json).
-3. [Reuse reconnaissance](research/REUSE-RECONNAISSANCE.md) · [source register](research/source-reuse.json) · [dependencies and rights](DEPENDENCIES.md).
-4. [Architecture](docs/ARCHITECTURE.md) · [security/compliance](docs/SECURITY-AND-COMPLIANCE.md) · [contracts](specifications/CONTRACTS.md).
-5. [18 skill specifications](skills/registry.json) · [experiments](experiments/PLAN.md) · [fixtures](experiments/fixtures.json).
-6. [Acceptance](verification/ACCEPTANCE.md) · [BLACKBOX](BLACKBOX.json) · [inventory](verification/file-inventory.json) · [recovery](recovery/RECOVERY.md).
-7. [Implementation handoff, not an execution order](handoff/CODEX-HANDOFF.md) · [competency evidence](docs/COMPETENCY-EVIDENCE.md) · [review packet](verification/REVIEW-PACKET.md).
+Synthetic single-profile evaluation. Follow-ups remain drafts. Browser data is local and unencrypted. A source rebuild requires separate authorized inputs.
 
-Authority: John P. Barros III. Genesis execution: TERMINUS. The HoloTrio, Suits Council and industry perspectives are simulated analytical roles, not third-party endorsement. No license for RealtyForge source is granted by publication; separately licensed components retain their own terms. No third-party source code copied. Independent acceptance pending.
+[![Candidate](https://img.shields.io/badge/Evaluation-v0.1.0--rc.1-0a513a?style=flat-square)](CHANGELOG.md)
+[![Runtime](https://img.shields.io/badge/CognitionForge-rc.10-355868?style=flat-square)](receipts/REALTYFORGE-REUSE-RECEIPT.json)
+[![Workflow](https://img.shields.io/badge/Workflow-model%20off-226346?style=flat-square)](BLACKBOX.json)
+[![Scope](https://img.shields.io/badge/Scope-synthetic%20only-A46427?style=flat-square)](docs/SECURITY-AND-COMPLIANCE.md)
+[![Skills](https://img.shields.io/badge/Skills-18%20mapped-455961?style=flat-square)](skills/registry.json)
+
+**Track a transaction from the first document to the next follow-up.** RealtyForge keeps a page reference beside each extracted date, surfaces conflicts and preserves the earlier version when a reviewer accepts a change.
+
+
+
+## What’s new in RealtyForge v0.1.0-rc.1
+
+The evaluation release adds buyer and seller files, local PDF and image recognition, reviewed date changes, missing-record lists, contact checks, a daily briefing and draft-only follow-ups. Ask the resident assistant where a deadline came from to inspect its evidence and procedure trace. No model setup is needed.
+
+For a separate reconstruction use the [recovery procedure](RECOVERY.md). Controlled inputs are required and deliberately excluded from Git. Use the official hosted evaluation. Use fictional materials only.
+
+[Operator guide](docs/OPERATOR-GUIDE.md) · [Review screen](docs/images/Review.png) · [Mobile](docs/images/Mobile.png) · [Amendment hold](docs/images/Hold.png) · [Assistant](docs/images/Assistant.png)
+
+## Engineering record
+
+- [Architecture](docs/ARCHITECTURE.md) and [capability map](specifications/evaluation.json)
+- [Phase I lab acceptance](verification/PHASE-I.md), [results](receipts/REALTYFORGE-REGRESSION-MATRIX.json) and [frozen source hashes](verification/runtime.sha256)
+- [Procedures](AGENTS.md), [reuse permissions](DEPENDENCIES.md), [interventions](interventions/PHASE-I.md) and [performance](receipts/REALTYFORGE-RESOURCE-PROFILE.json)
+- Genesis remains available at 8de5eab033583affeb40c4ca782abbafe5893d3c. Run its documentation validator only in that checkout.
+
+Unencrypted single-profile evaluation. Local approval simulations have no enterprise identity assurance. Real contracts, live connectors, messages, valuations and regulated decisions are outside scope. All original BARROS rights reserved. The generated property visuals depict fictional examples. Shield-style documentation badges use shields.io. The running app requests no badge or remote image.

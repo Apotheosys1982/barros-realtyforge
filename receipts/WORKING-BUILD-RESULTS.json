@@ -1,0 +1,250 @@
+{
+  "chrome": "159.0.8154.113",
+  "base": "isolated loopback",
+  "marks": {
+    "coldPageMs": 136,
+    "withBrowserBootMs": 693,
+    "warmPageMs": 50,
+    "openFormMs": 49,
+    "restartPageMs": 88,
+    "recoveryMs": 293,
+    "peakSampledChromeTreeMiB": 1053.40625,
+    "samples": 10,
+    "elapsedMs": 8020
+  },
+  "proof": [
+    "Desktop and mobile navigation, contact approval and duplicate detection",
+    "Fresh transaction and stale second tab refused",
+    "Three-page mixed PDF, exact page references, blank page, original hash, date, missing records and approval",
+    "Unsigned conflict held, rejected and distinct amendment approved with reviewer reason",
+    "Source-linked briefing, draft suppression, six executive reads with zero inference calls",
+    "Closed browser and relaunched with identical local journal and bytes",
+    "Seller creation, switching back, stale recovery staged without overwrite",
+    "Corruption rejected and independent storage slot restored with identical state"
+  ],
+  "readTimes": [
+    {
+      "name": "Packet.pdf",
+      "ms": 1413,
+      "hash": "e6ec48305dd7e7b0eca3cbcd67d346dce87f207c12d040a4fa21584e4c6e5625",
+      "bytes": 22700,
+      "pageCount": 3,
+      "confidence": [
+        95,
+        94,
+        0
+      ],
+      "values": [
+        "2027-04-15",
+        "2027-05-13"
+      ]
+    },
+    {
+      "name": "Draft.png",
+      "ms": 838,
+      "hash": "de826750cd85378e76473f2f7d1630d3fe68504edb625c7715d71b531cfeb62c",
+      "bytes": 45241,
+      "pageCount": 1,
+      "confidence": [
+        95
+      ],
+      "values": [
+        "2027-06-10"
+      ]
+    },
+    {
+      "name": "Amendment.png",
+      "ms": 859,
+      "hash": "328a6980dc8596bb7260f14f83690bd41b52245c0a41be12d7962ec62983cf3e",
+      "bytes": 45729,
+      "pageCount": 1,
+      "confidence": [
+        95
+      ],
+      "values": [
+        "2027-05-25"
+      ]
+    }
+  ],
+  "traces": [
+    {
+      "key": "attention",
+      "ms": 0.7999999970197678,
+      "trace": {
+        "plan": [
+          {
+            "id": "scope",
+            "needs": []
+          },
+          {
+            "id": "attention",
+            "needs": [
+              "scope"
+            ]
+          }
+        ],
+        "waves": [
+          [
+            "scope"
+          ],
+          [
+            "attention"
+          ]
+        ],
+        "calls": 0,
+        "events": []
+      }
+    },
+    {
+      "key": "missing",
+      "ms": 0.19999999552965164,
+      "trace": {
+        "plan": [
+          {
+            "id": "scope",
+            "needs": []
+          },
+          {
+            "id": "missing",
+            "needs": [
+              "scope"
+            ]
+          }
+        ],
+        "waves": [
+          [
+            "scope"
+          ],
+          [
+            "missing"
+          ]
+        ],
+        "calls": 0,
+        "events": []
+      }
+    },
+    {
+      "key": "amendment",
+      "ms": 0.20000000298023224,
+      "trace": {
+        "plan": [
+          {
+            "id": "scope",
+            "needs": []
+          },
+          {
+            "id": "amendment",
+            "needs": [
+              "scope"
+            ]
+          }
+        ],
+        "waves": [
+          [
+            "scope"
+          ],
+          [
+            "amendment"
+          ]
+        ],
+        "calls": 0,
+        "events": []
+      }
+    },
+    {
+      "key": "deadline",
+      "ms": 0.5,
+      "trace": {
+        "plan": [
+          {
+            "id": "scope",
+            "needs": []
+          },
+          {
+            "id": "deadline",
+            "needs": [
+              "scope"
+            ]
+          }
+        ],
+        "waves": [
+          [
+            "scope"
+          ],
+          [
+            "deadline"
+          ]
+        ],
+        "calls": 0,
+        "events": []
+      }
+    },
+    {
+      "key": "communications",
+      "ms": 0.10000000149011612,
+      "trace": {
+        "plan": [
+          {
+            "id": "scope",
+            "needs": []
+          },
+          {
+            "id": "communications",
+            "needs": [
+              "scope"
+            ]
+          }
+        ],
+        "waves": [
+          [
+            "scope"
+          ],
+          [
+            "communications"
+          ]
+        ],
+        "calls": 0,
+        "events": []
+      }
+    },
+    {
+      "key": "prepare",
+      "ms": 0.30000000447034836,
+      "trace": {
+        "plan": [
+          {
+            "id": "scope",
+            "needs": []
+          },
+          {
+            "id": "prepare",
+            "needs": [
+              "scope"
+            ]
+          }
+        ],
+        "waves": [
+          [
+            "scope"
+          ],
+          [
+            "prepare"
+          ]
+        ],
+        "calls": 0,
+        "events": []
+      }
+    }
+  ],
+  "offsite": [],
+  "errors": [],
+  "logs": [],
+  "exportHash": "4334cd13e0586ba846f1d5899038ad22600a40c632cf859975522602c974310c",
+  "stateRevision": 16,
+  "expected": {
+    "lot": "Fictional Lot 7380",
+    "anchor": "2027-04-15",
+    "closing": "2027-05-13",
+    "replacement": "2027-05-25"
+  }
+}

@@ -1,8 +1,8 @@
 ---
 id: RF-S18
 name: IndependentApplicationRecovery
-version: "0.0.1"
-status: proposed-procedure
+version: "0.1.0-rc.1"
+status: lab-exercised
 ---
 
 # IndependentApplicationRecovery
@@ -41,4 +41,4 @@ Exact inventory and commit, failed negative control expected, distinguish docume
 - [Acceptance](../../verification/ACCEPTANCE.md)
 
 ## Evidence classification
-Documented procedural specification only: not installed, invoked, tested on a RealtyForge implementation, independently accepted or production-qualified.
+Independent local bundle and offline npm cache, no clean machine. See [scoped tests](../../verification/PHASE-I.md). No independent acceptance, installation as a global skill or production qualification.

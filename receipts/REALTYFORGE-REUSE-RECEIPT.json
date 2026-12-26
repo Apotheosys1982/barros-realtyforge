@@ -1,0 +1,61 @@
+{
+  "project": "BARROS RealtyForge",
+  "version": "0.1.0-rc.1",
+  "workOrder": "BRS-REALTY-IMPLEMENTATION-002",
+  "genesis": "8de5eab033583affeb40c4ca782abbafe5893d3c",
+  "testedRevision": "c8207c7b7912222cd35f269836621e182f49a0f0",
+  "authority": "Local evaluation only",
+  "sources": [
+    {
+      "name": "ClaimsForge",
+      "revision": "8e22c775c86d5c334cf1e2939af4f5ca2d45a5b7",
+      "surface": "05_Packages/DocumentReader 1.0.0",
+      "use": "Direct unchanged local package",
+      "rights": "v0.5.0 clean recovery snapshot. Personal review and owner-authorized local evaluation. No redistribution.",
+      "evidence": "Rendered mixed PDF plus 2 images. English OCR, confidence, previews and worker assets exercised. No order logic."
+    },
+    {
+      "name": "CognitionForge",
+      "revision": "5068c89ebdee0644fccf5943f37ee799e2a0405c",
+      "surface": "src/index.js, src/executive.js, src/registry.js",
+      "use": "Direct unchanged rc.10 runtime",
+      "rights": "Proprietary owner evaluation only",
+      "evidence": "SHA-256 verified archive and three byte comparisons against pinned GitHub. 9 graph/direct comparisons plus 6 browser questions. No generation."
+    },
+    {
+      "name": "Lex 4i",
+      "revision": "c1eeda7c08a6113e8812f4bb0c82709bf8510bcf",
+      "surface": "lex_4i/intake.py",
+      "use": "Pattern only",
+      "rights": "No code copied",
+      "evidence": "SHA and page order rechecked. Native Python pipeline not embedded."
+    },
+    {
+      "name": "Fieldnote",
+      "revision": "36d0c852c7610a60c2fc4519a299e52547030b89",
+      "surface": "src/storage.js and src/app.js",
+      "use": "Pattern only, earlier available checkout",
+      "rights": "No code copied",
+      "evidence": "Independent IndexedDB store, restart and profile checks. No Fieldnote runtime."
+    },
+    {
+      "name": "VoiceForge",
+      "revision": "8a34db1f72b56f6adc271c204d317b6ca0fc8894",
+      "surface": "src/agent.ts",
+      "use": "Review design reference",
+      "rights": "No code copied",
+      "evidence": "Intent review separate from commit. Negative controls on grants. No host SDK."
+    },
+    {
+      "name": "Engineering Intervention Ledger",
+      "revision": "8f14caba3cc777fd3973ec1ef242bc2565f37c0e",
+      "surface": "tools/acceptance.mjs",
+      "use": "Direct external v1.2.0 lab check",
+      "rights": "Local evaluation only",
+      "evidence": "Ownership, omission and false proof negative controls. No runtime dependency."
+    }
+  ],
+  "archiveSHA256": "80d533007499c367922096d81ab5a9788cf3869e12efadbdb77c06506b56bfa2",
+  "lock": "332badade653311a1273543c292864be7b58e32e322bdb842b7c87e4aec601e3",
+  "limits": "All pinned portfolio source remains separate. No private implementation or archives on Board. See COMPONENTS.json for locked packages including optional platform builds."
+}

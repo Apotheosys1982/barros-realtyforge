@@ -1,0 +1,131 @@
+{
+  "project": "BARROS RealtyForge",
+  "version": "0.1.0-rc.1",
+  "workOrder": "BRS-REALTY-IMPLEMENTATION-002",
+  "genesis": "8de5eab033583affeb40c4ca782abbafe5893d3c",
+  "testedRevision": "c8207c7b7912222cd35f269836621e182f49a0f0",
+  "authority": "Local evaluation only",
+  "receiptUTC": "2026-12-26T20:04:07.028944+00:00",
+  "scope": "Private evaluation. Operator acceptance pending. No public promotion.",
+  "gates": {
+    "A": "PASSED",
+    "B": "PASSED",
+    "C": "PASSED",
+    "D": "PASSED",
+    "E": "PASSED"
+  },
+  "commands": [
+    "git switch -c evaluation/phase-i 8de5eab033583affeb40c4ca782abbafe5893d3c",
+    "python3 verification/validate_genesis.py (Genesis checkout only)",
+    "npm ci --offline --ignore-scripts --no-fund --no-audit",
+    "npm run build",
+    "node tests/verify.mjs",
+    "node serve.mjs",
+    "node tests/browser.mjs",
+    "diff -qr dist ../app/dist (recovered checkout)",
+    "External local EIL qualify() with gate assertions and mutation controls"
+  ],
+  "genesisValidation": {
+    "files": 57,
+    "hashedPayloads": 54,
+    "skills": 18,
+    "negativeMissingClosure": "rejected"
+  },
+  "origin": "Chrome loopback, isolated persistent profiles, desktop 1440x960 and 390x844 emulation",
+  "results": {
+    "protocolMatched": 36,
+    "otherControlGroups": 27,
+    "pairedGraphs": 9,
+    "browserPrompts": 6,
+    "receiptRevisionRestored": 16,
+    "modelCalls": 0,
+    "browserObservedExternalRequests": 0,
+    "physicalIPhone": "DEFERRED",
+    "production": "DEFERRED"
+  },
+  "earlierAttempts": [
+    "Async test syntax corrected",
+    "F25 surplus denial property removed, exact output comparison retained",
+    "Wrong-workspace negative initially reused same workspace, replaced with distinct ID",
+    "Hidden option matched instead of visible briefing answer. Scoped assertion and reran full sequence",
+    "Corrected out-of-tree acceptance module path before EIL execution"
+  ],
+  "recovery": "Local Git bundle, owner-only input archive, empty checkout, npm offline cache, byte-identical dist. Independent Chrome rerun.",
+  "evidence": [
+    {
+      "path": "docs/images/Assistant.png",
+      "bytes": 287025,
+      "sha256": "8b91099d43810b1655377755b6a17b607433835777c5ad9a016277acf1a23ddc"
+    },
+    {
+      "path": "docs/images/Desktop.png",
+      "bytes": 659243,
+      "sha256": "f6ce17c248899106747cb542ce5e051ef9d876c5eff7e35e17aa00ae64d25dfa"
+    },
+    {
+      "path": "docs/images/Hold.png",
+      "bytes": 207480,
+      "sha256": "bbc2ab4a9bbdbd00c0001419fc60f81dc53385a10a75bcf7d8cb5fb79959dea2"
+    },
+    {
+      "path": "docs/images/Mobile.png",
+      "bytes": 156565,
+      "sha256": "62f6fe5e151506170ca2764f4d5a452fb84110ec19b676c6da5ce58c272fdcc9"
+    },
+    {
+      "path": "docs/images/Review.png",
+      "bytes": 203867,
+      "sha256": "09a4ca78735f6cb49e7b12c6922b9918778a0a109e82019bc02d0b036d777b0a"
+    },
+    {
+      "path": "receipts/BROWSER-RESULTS.json",
+      "sha256": "1a851c575377a34242acf80397fc0d44e2e74797010ab452488ff3d918f1e0b4"
+    },
+    {
+      "path": "receipts/COMPONENTS.json",
+      "sha256": "84855cee146a50193db0b78f078fdffdcc97e89fd9caec3e55e91bd4c58b298c"
+    },
+    {
+      "path": "receipts/EIL-ACCEPTANCE.json",
+      "sha256": "a251288441134974e8c2b4bc2232720f806ca8586e401c1a81375b3db2699654"
+    },
+    {
+      "path": "receipts/PROTOCOL-RESULTS.json",
+      "sha256": "eed6fd7802665e060b82e47275c861e4fbfb9902d6d4b435eefd0616b2558855"
+    },
+    {
+      "path": "receipts/REALTYFORGE-CAPABILITY-MATRIX.json",
+      "sha256": "3a74ac8d15c0835a41dcc7933b8268bbaf2adcabf7f6b75328c9b46826e60283"
+    },
+    {
+      "path": "receipts/REALTYFORGE-ENGINEERING-ECONOMICS.json",
+      "sha256": "fca5e0e56fea77928a82d771ccad2c3cc5e1b495d16e607b33b7910199c52513"
+    },
+    {
+      "path": "receipts/REALTYFORGE-REGRESSION-MATRIX.json",
+      "sha256": "e92f6a34e5c6235f224b892190512f3705de1cdf19d94e1f36ec33115bc1b293"
+    },
+    {
+      "path": "receipts/REALTYFORGE-RESOURCE-PROFILE.json",
+      "sha256": "ce89b64b5eba6ece83a2022fc493153473d2296dd748420e827bc02dc3aa1141"
+    },
+    {
+      "path": "receipts/REALTYFORGE-REUSE-RECEIPT.json",
+      "sha256": "776fb0a78ccedadd416b9aa4f1516132f3173721179050a1dc1a0f6cdbe0ad84"
+    },
+    {
+      "path": "verification/runtime-inventory.json",
+      "sha256": "9152d2405d6b9ad6c61b3f59ff3c349352b6683bee3043def85ace31a309a4e9"
+    },
+    {
+      "path": "receipts/WORKING-BUILD-RESULTS.json",
+      "sha256": "79ed5a32c43ba03b271d1c8d99e3fd879bc470fefc6138d98969b31571cd5532"
+    }
+  ],
+  "limits": [
+    "Original recovery package local only",
+    "Unencrypted single browser evaluation",
+    "Unknown first OCR latency variance",
+    "No human acceptance, live integrations, legal authority or device qualification"
+  ]
+}

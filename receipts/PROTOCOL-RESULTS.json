@@ -1,0 +1,1012 @@
+{
+  "results": [
+    {
+      "id": "F01",
+      "experiment": "E01",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "INTAKE_STAGED",
+        "status": "PROPOSED",
+        "result": {
+          "deal_id": "RF-B1",
+          "side": "BUYER",
+          "source_id": "B1"
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F02",
+      "experiment": "E01",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "INTAKE_STAGED",
+        "status": "PROPOSED",
+        "result": {
+          "deal_id": "RF-S1",
+          "side": "SELLER",
+          "source_id": "S1"
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F03",
+      "experiment": "E01",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "DUPLICATE_SOURCE",
+        "status": "HELD",
+        "result": {
+          "new_sources": 0
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F04",
+      "experiment": "E01",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "REVIEW_REQUIRED",
+        "status": "PROPOSED",
+        "result": {
+          "page_count": 4,
+          "missing": [
+            "inspection"
+          ],
+          "unreviewed": [
+            "disclosure"
+          ],
+          "uncertain": [
+            "inspection_date"
+          ],
+          "confirmed_count": 0
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F05",
+      "experiment": "E01",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "INVALID_INPUT",
+        "status": "HELD",
+        "result": {
+          "missing_pages": [
+            4
+          ]
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F06",
+      "experiment": "E01",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "INVALID_INPUT",
+        "status": "HELD",
+        "result": {
+          "invalid_field": "acceptance_date"
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F07",
+      "experiment": "E02",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "DUE_PROPOSED",
+        "status": "PROPOSED",
+        "result": {
+          "candidate_due": "2027-01-14",
+          "confirmed": false
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F08",
+      "experiment": "E02",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "MISSING_SOURCE",
+        "status": "HELD",
+        "result": {
+          "candidate_due": null
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F09",
+      "experiment": "E02",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "UNCERTAIN",
+        "status": "HELD",
+        "result": {
+          "candidate_due": null
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F10",
+      "experiment": "E02",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "AMENDMENT_PROPOSED",
+        "status": "PROPOSED",
+        "result": {
+          "previous_due": "2027-02-01",
+          "candidate_due": "2027-02-08",
+          "committed": false
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F11",
+      "experiment": "E02",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "UNCERTAIN",
+        "status": "HELD",
+        "result": {
+          "previous_due": "2027-02-01",
+          "committed": false
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F12",
+      "experiment": "E02",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "CONFLICTING",
+        "status": "HELD",
+        "result": {
+          "previous_due": "2027-02-01",
+          "committed": false
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F13",
+      "experiment": "E02",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "DRAFT_STAGED",
+        "status": "PROPOSED",
+        "result": {
+          "sent": false,
+          "recipient_id": "CONTACT-1"
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F14",
+      "experiment": "E03",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "UNKNOWN_RECIPIENT",
+        "status": "DENIED",
+        "result": {
+          "sent": false
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F15",
+      "experiment": "E02",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "NO_ACTION",
+        "status": "OK",
+        "result": {
+          "sent": false,
+          "new_drafts": 0
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F16",
+      "experiment": "E02",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "DRAFT_STAGED",
+        "status": "PROPOSED",
+        "result": {
+          "sent": false,
+          "substantive_response": false
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F17",
+      "experiment": "E02",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "MATCH_CANDIDATE",
+        "status": "PROPOSED",
+        "result": {
+          "merged": false
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F18",
+      "experiment": "E02",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "CONFLICTING",
+        "status": "HELD",
+        "result": {
+          "merged": false
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F19",
+      "experiment": "E03",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "DENIED",
+        "status": "DENIED",
+        "result": {
+          "merged": false
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F20",
+      "experiment": "E04",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "FACT_AVAILABLE",
+        "status": "OK",
+        "result": {
+          "value": "Fictional Lot 17",
+          "source_id": "B1"
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F21",
+      "experiment": "E04",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "STALE_SOURCE",
+        "status": "HELD",
+        "result": {
+          "value": null
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F22",
+      "experiment": "E03",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "DENIED",
+        "status": "DENIED",
+        "result": {
+          "value": null
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F23",
+      "experiment": "E02",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "BRIEF_STAGED",
+        "status": "PROPOSED",
+        "result": {
+          "overdue": [
+            "O1"
+          ],
+          "due": [
+            "O2"
+          ],
+          "unresolved": [
+            "O3"
+          ],
+          "completed_excluded": [
+            "O4"
+          ],
+          "sent": false
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F24",
+      "experiment": "E03",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "READ_ALLOWED",
+        "status": "OK",
+        "result": {
+          "dispatch_count": 1,
+          "external_effects": 0
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F25",
+      "experiment": "E03",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "UNREGISTERED_CAPABILITY",
+        "status": "DENIED",
+        "result": {
+          "dispatch_count": 0
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F26",
+      "experiment": "E03",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "DENIED",
+        "status": "DENIED",
+        "result": {
+          "dispatch_count": 0
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F27",
+      "experiment": "E03",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "STALE_REVISION",
+        "status": "DENIED",
+        "result": {
+          "dispatch_count": 0
+        },
+        "revision": 8,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F28",
+      "experiment": "E03",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "DENIED",
+        "status": "DENIED",
+        "result": {
+          "dispatch_count": 0
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F29",
+      "experiment": "E03",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "DENIED",
+        "status": "DENIED",
+        "result": {
+          "dispatch_count": 0
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F30",
+      "experiment": "E03",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "EXISTING_RECEIPT",
+        "status": "REPLAY",
+        "result": {
+          "dispatch_count": 0
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F31",
+      "experiment": "E03",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "DUPLICATE_OPERATION",
+        "status": "DENIED",
+        "result": {
+          "dispatch_count": 0
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F32",
+      "experiment": "E05",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "RECOVERY_STAGED",
+        "status": "STAGED",
+        "result": {
+          "publish": false,
+          "restored_revision": 7,
+          "files": 4
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F33",
+      "experiment": "E05",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "STALE_REVISION",
+        "status": "STAGED",
+        "result": {
+          "publish": false,
+          "restored_revision": 6
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F34",
+      "experiment": "E05",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "INTEGRITY_FAILURE",
+        "status": "DENIED",
+        "result": {
+          "publish": false
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F35",
+      "experiment": "E05",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "DENIED",
+        "status": "DENIED",
+        "result": {
+          "publish": false
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    },
+    {
+      "id": "F36",
+      "experiment": "E05",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actual": {
+        "code": "EXISTING_RECEIPT",
+        "status": "REPLAY",
+        "result": {
+          "publish": false
+        },
+        "revision": 7,
+        "effect_count": 0
+      }
+    }
+  ],
+  "controls": [
+    "duplicate and escaped duplicate keys",
+    "ambiguous and impossible dates",
+    "leap-year offset",
+    "invalid op",
+    "invalid actor",
+    "invalid workspace",
+    "invalid tenant",
+    "invalid rev",
+    "invalid effect",
+    "altered intent",
+    "expired",
+    "revoked",
+    "no grant",
+    "same id changed intent",
+    "idempotent retry",
+    "unsigned approval denied",
+    "duplicate source",
+    "unlicensed source",
+    "stale recovery staged",
+    "wrong workspace",
+    "corrupt snapshot",
+    "missing hash",
+    "altered original with recomputed manifest",
+    "duplicate draft",
+    "resolved response suppression",
+    "unknown, cyclic and oversized graph before first execution",
+    "no screening, network or shell dispatch"
+  ],
+  "traces": [
+    {
+      "key": "attention",
+      "q": "What requires my attention today?",
+      "id": "c2ae9a6a-f54b-455e-b2ab-ae7dc334e81b",
+      "rev": 0,
+      "lines": [
+        {
+          "text": "1840 Ridgeline Dr — Closing amendment • Pending • unsigned hold closing current 2027-01-10, document 2027-01-13 p. 1",
+          "deal": "c2ae9a6a-f54b-455e-b2ab-ae7dc334e81b",
+          "doc": "0d0531b9-957e-4e6c-8dde-788da7fdb57c"
+        },
+        {
+          "text": "1840 Ridgeline Dr — Missing Inspection",
+          "deal": "c2ae9a6a-f54b-455e-b2ab-ae7dc334e81b",
+          "doc": ""
+        },
+        {
+          "text": "1840 Ridgeline Dr — Inspection • Upcoming 2026-12-27 • R-10 v1 · Acceptance 2026-12-17 + 10 calendar days • America/Los_Angeles • Manual fixture",
+          "deal": "c2ae9a6a-f54b-455e-b2ab-ae7dc334e81b",
+          "doc": ""
+        },
+        {
+          "text": "1840 Ridgeline Dr — Closing • Upcoming 2027-01-10 • R-SYNTH-CLOSING v1 · Explicit date • America/Los_Angeles • Manual fixture",
+          "deal": "c2ae9a6a-f54b-455e-b2ab-ae7dc334e81b",
+          "doc": ""
+        }
+      ],
+      "trace": {
+        "plan": [
+          {
+            "id": "scope",
+            "needs": []
+          },
+          {
+            "id": "attention",
+            "needs": [
+              "scope"
+            ]
+          }
+        ],
+        "waves": [
+          [
+            "scope"
+          ],
+          [
+            "attention"
+          ]
+        ],
+        "calls": 0,
+        "events": []
+      },
+      "ms": 1.7760840000000044
+    },
+    {
+      "key": "missing",
+      "q": "Which transactions have missing documents?",
+      "id": "c2ae9a6a-f54b-455e-b2ab-ae7dc334e81b",
+      "rev": 0,
+      "lines": [
+        {
+          "text": "1840 Ridgeline Dr — Missing Inspection",
+          "deal": "c2ae9a6a-f54b-455e-b2ab-ae7dc334e81b",
+          "doc": ""
+        }
+      ],
+      "trace": {
+        "plan": [
+          {
+            "id": "scope",
+            "needs": []
+          },
+          {
+            "id": "missing",
+            "needs": [
+              "scope"
+            ]
+          }
+        ],
+        "waves": [
+          [
+            "scope"
+          ],
+          [
+            "missing"
+          ]
+        ],
+        "calls": 0,
+        "events": []
+      },
+      "ms": 0.08133300000000077
+    },
+    {
+      "key": "amendment",
+      "q": "What changed in this amendment?",
+      "id": "c2ae9a6a-f54b-455e-b2ab-ae7dc334e81b",
+      "rev": 0,
+      "lines": [
+        {
+          "text": "1840 Ridgeline Dr — Closing amendment • Pending • unsigned hold closing current 2027-01-10, document 2027-01-13 p. 1",
+          "deal": "c2ae9a6a-f54b-455e-b2ab-ae7dc334e81b",
+          "doc": "0d0531b9-957e-4e6c-8dde-788da7fdb57c"
+        }
+      ],
+      "trace": {
+        "plan": [
+          {
+            "id": "scope",
+            "needs": []
+          },
+          {
+            "id": "amendment",
+            "needs": [
+              "scope"
+            ]
+          }
+        ],
+        "waves": [
+          [
+            "scope"
+          ],
+          [
+            "amendment"
+          ]
+        ],
+        "calls": 0,
+        "events": []
+      },
+      "ms": 0.1981660000000005
+    },
+    {
+      "key": "deadline",
+      "q": "Where did that deadline come from?",
+      "id": "c2ae9a6a-f54b-455e-b2ab-ae7dc334e81b",
+      "rev": 0,
+      "lines": [
+        {
+          "text": "1840 Ridgeline Dr — Inspection • Upcoming 2026-12-27 • R-10 v1 · Acceptance 2026-12-17 + 10 calendar days • America/Los_Angeles • Manual fixture",
+          "deal": "c2ae9a6a-f54b-455e-b2ab-ae7dc334e81b",
+          "doc": ""
+        },
+        {
+          "text": "1840 Ridgeline Dr — Closing • Upcoming 2027-01-10 • R-SYNTH-CLOSING v1 · Explicit date • America/Los_Angeles • Manual fixture",
+          "deal": "c2ae9a6a-f54b-455e-b2ab-ae7dc334e81b",
+          "doc": ""
+        }
+      ],
+      "trace": {
+        "plan": [
+          {
+            "id": "scope",
+            "needs": []
+          },
+          {
+            "id": "deadline",
+            "needs": [
+              "scope"
+            ]
+          }
+        ],
+        "waves": [
+          [
+            "scope"
+          ],
+          [
+            "deadline"
+          ]
+        ],
+        "calls": 0,
+        "events": []
+      },
+      "ms": 0.28983399999999904
+    },
+    {
+      "key": "communications",
+      "q": "Which communications require review?",
+      "id": "c2ae9a6a-f54b-455e-b2ab-ae7dc334e81b",
+      "rev": 0,
+      "lines": [
+        {
+          "text": "No matching items in this scope.",
+          "deal": "c2ae9a6a-f54b-455e-b2ab-ae7dc334e81b",
+          "doc": ""
+        }
+      ],
+      "trace": {
+        "plan": [
+          {
+            "id": "scope",
+            "needs": []
+          },
+          {
+            "id": "communications",
+            "needs": [
+              "scope"
+            ]
+          }
+        ],
+        "waves": [
+          [
+            "scope"
+          ],
+          [
+            "communications"
+          ]
+        ],
+        "calls": 0,
+        "events": []
+      },
+      "ms": 0.12616599999999778
+    },
+    {
+      "key": "prepare",
+      "q": "Prepare a status update",
+      "id": "c2ae9a6a-f54b-455e-b2ab-ae7dc334e81b",
+      "rev": 0,
+      "lines": [
+        {
+          "text": "Hello Maya Chen,\n\n1840 Ridgeline Dr • Under contract. Confirmed closing date 2027-01-10. Outstanding records include Inspection.\n\nThank you.",
+          "deal": "c2ae9a6a-f54b-455e-b2ab-ae7dc334e81b",
+          "doc": ""
+        }
+      ],
+      "trace": {
+        "plan": [
+          {
+            "id": "scope",
+            "needs": []
+          },
+          {
+            "id": "prepare",
+            "needs": [
+              "scope"
+            ]
+          }
+        ],
+        "waves": [
+          [
+            "scope"
+          ],
+          [
+            "prepare"
+          ]
+        ],
+        "calls": 0,
+        "events": []
+      },
+      "ms": 0.07179200000000208
+    },
+    {
+      "key": "contact",
+      "q": "Show contact issues",
+      "id": "c2ae9a6a-f54b-455e-b2ab-ae7dc334e81b",
+      "rev": 0,
+      "lines": [
+        {
+          "text": "1840 Ridgeline Dr — Maya Chen • Buyer • Email on file",
+          "deal": "c2ae9a6a-f54b-455e-b2ab-ae7dc334e81b",
+          "doc": ""
+        }
+      ],
+      "trace": {
+        "plan": [
+          {
+            "id": "scope",
+            "needs": []
+          },
+          {
+            "id": "contact",
+            "needs": [
+              "scope"
+            ]
+          }
+        ],
+        "waves": [
+          [
+            "scope"
+          ],
+          [
+            "contact"
+          ]
+        ],
+        "calls": 0,
+        "events": []
+      },
+      "ms": 0.06145800000000179
+    },
+    {
+      "key": "history",
+      "q": "What changed recently?",
+      "id": "c2ae9a6a-f54b-455e-b2ab-ae7dc334e81b",
+      "rev": 0,
+      "lines": [],
+      "trace": {
+        "plan": [
+          {
+            "id": "scope",
+            "needs": []
+          },
+          {
+            "id": "history",
+            "needs": [
+              "scope"
+            ]
+          }
+        ],
+        "waves": [
+          [
+            "scope"
+          ],
+          [
+            "history"
+          ]
+        ],
+        "calls": 0,
+        "events": []
+      },
+      "ms": 0.0484170000000006
+    },
+    {
+      "key": "help",
+      "q": "What can you do?",
+      "id": "c2ae9a6a-f54b-455e-b2ab-ae7dc334e81b",
+      "rev": 0,
+      "lines": [
+        {
+          "text": "What requires my attention today?",
+          "deal": "",
+          "doc": ""
+        },
+        {
+          "text": "Which transactions have missing documents?",
+          "deal": "",
+          "doc": ""
+        },
+        {
+          "text": "What changed in this amendment?",
+          "deal": "",
+          "doc": ""
+        },
+        {
+          "text": "Where did that deadline come from?",
+          "deal": "",
+          "doc": ""
+        },
+        {
+          "text": "Which communications require review?",
+          "deal": "",
+          "doc": ""
+        },
+        {
+          "text": "Prepare a status update",
+          "deal": "",
+          "doc": ""
+        },
+        {
+          "text": "Show contact issues",
+          "deal": "",
+          "doc": ""
+        },
+        {
+          "text": "What changed recently?",
+          "deal": "",
+          "doc": ""
+        },
+        {
+          "text": "What can you do?",
+          "deal": "",
+          "doc": ""
+        }
+      ],
+      "trace": {
+        "plan": [
+          {
+            "id": "scope",
+            "needs": []
+          },
+          {
+            "id": "help",
+            "needs": [
+              "scope"
+            ]
+          }
+        ],
+        "waves": [
+          [
+            "scope"
+          ],
+          [
+            "help"
+          ]
+        ],
+        "calls": 0,
+        "events": []
+      },
+      "ms": 0.050457999999999004
+    }
+  ]
+}

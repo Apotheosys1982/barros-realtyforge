@@ -1,8 +1,8 @@
 ---
 id: RF-S06
 name: OutstandingDocumentDetection
-version: "0.0.1"
-status: proposed-procedure
+version: "0.1.0-rc.1"
+status: partial
 ---
 
 # OutstandingDocumentDetection
@@ -40,4 +40,4 @@ Known missing vs partial vs present statuses; no false pass from similar filenam
 - [Acceptance](../../verification/ACCEPTANCE.md)
 
 ## Evidence classification
-Documented procedural specification only: not installed, invoked, tested on a RealtyForge implementation, independently accepted or production-qualified.
+Checklist gaps and pending records. Operator selects category. See [scoped tests](../../verification/PHASE-I.md). No independent acceptance, installation as a global skill or production qualification.

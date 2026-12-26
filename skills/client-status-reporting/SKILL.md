@@ -1,8 +1,8 @@
 ---
 id: RF-S11
 name: ClientStatusReporting
-version: "0.0.1"
-status: proposed-procedure
+version: "0.1.0-rc.1"
+status: partial
 ---
 
 # ClientStatusReporting
@@ -41,4 +41,4 @@ Every reported fact has source, every unresolved item visible, stale draft block
 - [Acceptance](../../verification/ACCEPTANCE.md)
 
 ## Evidence classification
-Documented procedural specification only: not installed, invoked, tested on a RealtyForge implementation, independently accepted or production-qualified.
+Status proposal and review. No transmission. See [scoped tests](../../verification/PHASE-I.md). No independent acceptance, installation as a global skill or production qualification.

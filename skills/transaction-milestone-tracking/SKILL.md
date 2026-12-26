@@ -1,8 +1,8 @@
 ---
 id: RF-S05
 name: TransactionMilestoneTracking
-version: "0.0.1"
-status: proposed-procedure
+version: "0.1.0-rc.1"
+status: lab-exercised
 ---
 
 # TransactionMilestoneTracking
@@ -41,4 +41,4 @@ Known synthetic offset exact; unsigned conflict held; approved date preserved un
 - [Acceptance](../../verification/ACCEPTANCE.md)
 
 ## Evidence classification
-Documented procedural specification only: not installed, invoked, tested on a RealtyForge implementation, independently accepted or production-qualified.
+R-10, closing and approved amendment changes only. See [scoped tests](../../verification/PHASE-I.md). No independent acceptance, installation as a global skill or production qualification.

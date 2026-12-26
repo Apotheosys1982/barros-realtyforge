@@ -1,0 +1,156 @@
+{
+  "project": "BARROS RealtyForge",
+  "version": "0.1.0-rc.1",
+  "workOrder": "BRS-REALTY-IMPLEMENTATION-002",
+  "genesis": "8de5eab033583affeb40c4ca782abbafe5893d3c",
+  "testedRevision": "c8207c7b7912222cd35f269836621e182f49a0f0",
+  "authority": "Local evaluation only",
+  "modules": [
+    {
+      "module": "DealDesk",
+      "contract": "intake",
+      "owner": "RealtyForge",
+      "file": "src/workspace.js",
+      "observed": "Buyer and seller intake, stage, revisions and tasks",
+      "authority": "Human creation and stage confirmation",
+      "limits": "Manual addresses only",
+      "caseIds": [
+        "F01",
+        "F02",
+        "F03"
+      ]
+    },
+    {
+      "module": "DocumentIntelligence",
+      "contract": "review",
+      "owner": "RealtyForge",
+      "file": "src/intake.js",
+      "observed": "Native PDF layer, page OCR, SHA-256, proposals and holds",
+      "authority": "User chooses record type and verifies receipt",
+      "limits": "English, labeled dates, 20 pages, 15 MiB, no signature verification",
+      "caseIds": [
+        "F04",
+        "F05",
+        "F06"
+      ]
+    },
+    {
+      "module": "DeadlineEngine",
+      "contract": "evaluate",
+      "owner": "RealtyForge",
+      "file": "src/domain.js",
+      "observed": "R-10 calendar days and R-SYNTH-CLOSING explicit date",
+      "authority": "Only approved dates drive live milestones",
+      "limits": "No legal deadlines or holiday logic",
+      "caseIds": [
+        "F07",
+        "F08",
+        "F09",
+        "F10",
+        "F11",
+        "F12"
+      ]
+    },
+    {
+      "module": "FollowUpAssistant",
+      "contract": "draft",
+      "owner": "RealtyForge",
+      "file": "src/workspace.js",
+      "observed": "Three local draft modes and reply suppression",
+      "authority": "Operator saves or marks reviewed",
+      "limits": "No delivery or mailbox. Greeting omitted for unclear contact.",
+      "caseIds": [
+        "F13",
+        "F14",
+        "F15",
+        "F16"
+      ]
+    },
+    {
+      "module": "ContactIntelligence",
+      "contract": "reconcile",
+      "owner": "RealtyForge",
+      "file": "src/domain.js",
+      "observed": "Reviewed contacts, matching email and gaps",
+      "authority": "Operator edits local records",
+      "limits": "No auto-merge, scoring or contact enrichment",
+      "caseIds": [
+        "F17",
+        "F18",
+        "F19"
+      ]
+    },
+    {
+      "module": "PropertyIntelligence",
+      "contract": "verify",
+      "owner": "RealtyForge",
+      "file": "src/workspace.js",
+      "observed": "Property and source reference at creation, freshness in protocol",
+      "authority": "Manual fictional register only",
+      "limits": "No provider, valuation or external validation",
+      "caseIds": [
+        "F20",
+        "F21",
+        "F22"
+      ]
+    },
+    {
+      "module": "DailyOperationsBriefing",
+      "contract": "summarize",
+      "owner": "RealtyForge",
+      "file": "src/executive.js",
+      "observed": "On-demand scoped attention and source navigation",
+      "authority": "Read plus local conversation receipt",
+      "limits": "No scheduled job",
+      "caseIds": [
+        "F23"
+      ]
+    },
+    {
+      "module": "ResidentAgent",
+      "contract": "dispatch",
+      "owner": "RealtyForge",
+      "file": "src/executive.js",
+      "observed": "Registered deterministic graph execution",
+      "authority": "Read and propose only",
+      "limits": "Bounded expressions, last 20 questions, no LLM",
+      "caseIds": [
+        "F24",
+        "F25",
+        "F26",
+        "F27",
+        "F28",
+        "F29",
+        "F30",
+        "F31"
+      ]
+    },
+    {
+      "module": "PersistentWorkspace",
+      "contract": "recover",
+      "owner": "RealtyForge",
+      "file": "src/storage.js",
+      "observed": "Atomic journal, export, staging, restore separate slot",
+      "authority": "Explicit local recovery",
+      "limits": "Unencrypted browser profile with trust in operator exports",
+      "caseIds": [
+        "F32",
+        "F33",
+        "F34",
+        "F35",
+        "F36"
+      ]
+    }
+  ],
+  "graphs": [
+    "attention",
+    "missing",
+    "amendment",
+    "deadline",
+    "communications",
+    "prepare",
+    "contact",
+    "history",
+    "help"
+  ]
+}

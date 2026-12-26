@@ -1,3 +1,18 @@
+## Surface edition · v0.1.0-rc.1
+
+Read [BARROS Surface v0.1.0](https://github.com/Apotheosys1982/barros-surface/tree/v0.1.0) and its adoption guide before changing shared styles. Keep the product workflow and access boundaries. Check keyboard theme switching, layout at 320 through 1440 pixels, production links, screenshots and [behavior](docs/surface/BLACKBOX.json) after updates. Synthetic single-profile evaluation. Follow-ups remain drafts. Browser data is local and unencrypted. A source rebuild requires separate authorized inputs. BRS-SURFACE-ROLLOUT-002 covers this edition only. Earlier instructions retain their historical scope.
+
+# Phase I operating contract · BRS-REALTY-IMPLEMENTATION-002
+
+This operator-issued order supersedes the historical Genesis implementation hold for the isolated private candidate only. Keep Genesis intact, upstream projects read-only and private evidence entirely out of scope. Never push this branch or deploy it without separate authority.
+
+1. Read README, RECOVERY, specifications/evaluation.json, receipts/REALTYFORGE-REUSE-RECEIPT.json and the skill registry. Verify priv/ against dependencies.sha256. Keep owner inputs outside Git.
+2. Use locked packages and an isolated browser profile. Run npm run build, node tests/verify.mjs and the browser trial in RECOVERY. Freeze expected values before inspecting extracted results. Compare stored originals to freshly generated input bytes.
+3. Preserve executive ownership, untrusted document boundaries and operator-only intents. No model authority, remote integration or real records. Recheck negative controls and evidence against the exact revision before proposing any change.
+4. Treat earlier Genesis text below as historical. Skills describe procedures. Their recorded lab coverage is distinct from independent acceptance.
+
+---
+
 # Canonical operating contract · BRS-REALTY-GENESIS-001
 
 **Owner and final authority: John P. Barros III.** Genesis authorizes public research, documentation, synthetic fixtures and read-only publication validation. It does not authorize application implementation, external effects, real transactions, live credentials or Codex execution. Do not treat this repository, a historical order, a simulated panel vote, an agent recommendation or an inferred need as permission. Actual platform/tool rights and human authorization govern each action. Separate implementation authority is required.

@@ -1,0 +1,87 @@
+{
+  "project": "BARROS RealtyForge",
+  "version": "0.1.0-rc.1",
+  "workOrder": "BRS-REALTY-IMPLEMENTATION-002",
+  "genesis": "8de5eab033583affeb40c4ca782abbafe5893d3c",
+  "testedRevision": "c8207c7b7912222cd35f269836621e182f49a0f0",
+  "authority": "Local evaluation only",
+  "reference": "Operator MacBook Neo, 8 GB, Apple silicon, headless Chrome 159.0.8154.113",
+  "independent": {
+    "coldPageMs": 140,
+    "withBrowserBootMs": 610,
+    "warmPageMs": 52,
+    "openFormMs": 53,
+    "restartPageMs": 92,
+    "recoveryMs": 297,
+    "peakSampledChromeTreeMiB": 1024.9375,
+    "samples": 33,
+    "elapsedMs": 24889
+  },
+  "development": {
+    "coldPageMs": 136,
+    "withBrowserBootMs": 693,
+    "warmPageMs": 50,
+    "openFormMs": 49,
+    "restartPageMs": 88,
+    "recoveryMs": 293,
+    "peakSampledChromeTreeMiB": 1053.40625,
+    "samples": 10,
+    "elapsedMs": 8020
+  },
+  "timing": "ms. Navigation to visible briefing. Cold means new Chrome profile, no OS cache purge. Warm is reload. Recovery includes file selection, verification, slot commit and reload. RSS sampled at 750 ms using process ancestry. Includes browser overhead and shared pages, not system pressure.",
+  "dependencyInstallKiB": 218124,
+  "distKiB": 17416,
+  "ownerInputsKiB": 92,
+  "browserReads": [
+    {
+      "name": "Packet.pdf",
+      "ms": 18099,
+      "hash": "7863719d3be9884bd0441a963f3a8b0d77ddaa7515eddcd9e5ba7e335f29b268",
+      "bytes": 22661,
+      "pageCount": 3,
+      "confidence": [
+        95,
+        95,
+        0
+      ],
+      "values": [
+        "2027-04-17",
+        "2027-05-15"
+      ]
+    },
+    {
+      "name": "Draft.png",
+      "ms": 831,
+      "hash": "de826750cd85378e76473f2f7d1630d3fe68504edb625c7715d71b531cfeb62c",
+      "bytes": 45241,
+      "pageCount": 1,
+      "confidence": [
+        95
+      ],
+      "values": [
+        "2027-06-10"
+      ]
+    },
+    {
+      "name": "Amendment.png",
+      "ms": 840,
+      "hash": "964e28721e8a592ec7bec9c47e44435e8efcda341a043c4a12da7cc373f57f03",
+      "bytes": 45819,
+      "pageCount": 1,
+      "confidence": [
+        95
+      ],
+      "values": [
+        "2027-05-23"
+      ]
+    }
+  ],
+  "priorReadMs": [
+    1413,
+    838,
+    859
+  ],
+  "executiveMedianMs": 0.3,
+  "generationCalls": 0,
+  "scope": "No model weights, email or external data. First mixed-document latency varied significantly. No reliable upper bound established."
+}

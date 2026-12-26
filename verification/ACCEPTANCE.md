@@ -1,3 +1,9 @@
+# Evaluation results
+
+[Phase I](PHASE-I.md) reports the current gates. Genesis criteria below remain the historical preregistration. Check hashes against the revision stated in runtime-inventory.json.
+
+---
+
 # Qualification gates
 
 | Gate | Required evidence | Current scope |

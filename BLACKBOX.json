@@ -1,37 +1,46 @@
 {
-  "schema_version":"1.0",
-  "project":"BARROS RealtyForge",
-  "work_order":"BRS-REALTY-GENESIS-001",
-  "version":"0.0.1",
-  "operator":"John P. Barros III",
-  "execution_authority":"TERMINUS",
-  "date_pacific":"2026-12-25",
-  "classification":"GENESIS_DOCUMENTATION_ONLY",
-  "research_register":"research/sources.json",
-  "source_reuse_register":"research/source-reuse.json",
-  "skill_registry":"skills/registry.json",
-  "skills_specified":18,
-  "skills_installed":0,
-  "skills_executed":0,
-  "skills_qualified":0,
-  "modules_specified":9,
-  "experiments_pre_registered":6,
-  "structured_synthetic_cases":36,
-  "illustrative_economics_cases":2,
-  "raw_negative_cases":1,
-  "application_implementations":0,
-  "application_runs":0,
-  "component_executions":0,
-  "benchmark_runs":0,
-  "codex_invocations":0,
-  "external_communications":0,
-  "existing_barros_repositories_modified":0,
-  "independent_acceptance":"PENDING",
-  "market_validation":"NOT_ESTABLISHED",
-  "validation":"verification/validate_genesis.py",
-  "inventory":"verification/file-inventory.json",
-  "badge_receipt":"receipts/BADGES.json",
-  "local_receipt":"receipts/GENESIS-DOCUMENT-VALIDATION.json",
-  "publication_receipt":"receipts/GENESIS-CLOSURE.json",
-  "limitations":["Source inspection bounded to recorded excerpts; no package installs, dependency execution or license transfers.","No real data, buyer, MLS, CRM, legal/compliance qualification, deployed product, measured reuse reduction or benchmark.","Independent panel acceptance and operator implementation approval reserved; receipt verifies public docs only."]
+  "work": "BRS-SURFACE-ROLLOUT-002",
+  "product": "RealtyForge",
+  "version": "v0.1.0-rc.1",
+  "upstream": "8de5eab033583affeb40c4ca782abbafe5893d3c",
+  "surface": "cded9061060dd1646ea1ddb68174a91eb2a36584",
+  "url": "https://barros-realtyforge.netlify.app/",
+  "netlify": "6b3044b840cc234bae06f0c5",
+  "verifiedFiles": 10,
+  "method": "Fresh Chrome contexts, service workers blocked, original Netlify production paths and byte inventory compared by file SHA-1. Screenshot digests use SHA-256.",
+  "publicChecks": {
+    "desktop": {
+      "actions": [
+        "theme keyboard toggle and return",
+        "grounded briefing"
+      ],
+      "widthChecks": 8,
+      "chrome": "159.0.8154.113",
+      "screenshot": "95a447c677152c8634c75d8b11e9b9268db2fed3053e1f44dd0dfca1b49ad86a"
+    },
+    "mobile": {
+      "actions": [
+        "theme keyboard toggle and return",
+        "grounded briefing"
+      ],
+      "widthChecks": 8,
+      "chrome": "159.0.8154.113",
+      "screenshot": "7e2393ad820deec04ceb77e0a2a9c89d1c52b1819a80d2a1fab9a37aab8f303a"
+    }
+  },
+  "local": "Node verification and browser workflow including transaction intake, conflicts, drafts, restart and recovery.",
+  "boundaries": "Synthetic single-profile evaluation. Follow-ups remain drafts. Browser data is local and unencrypted. A source rebuild requires separate authorized inputs.",
+  "notExercised": [
+    "Physical iPhone",
+    "Existing device cache migration",
+    "Screen reader"
+  ],
+  "priorLabRecord": "receipts/PHASE-I-BLACKBOX.json",
+  "historicalGates": {
+    "A": "PASSED",
+    "B": "PASSED",
+    "C": "PASSED",
+    "D": "PASSED",
+    "E": "PASSED"
+  }
 }

@@ -1,0 +1,317 @@
+{
+  "project": "BARROS RealtyForge",
+  "version": "0.1.0-rc.1",
+  "workOrder": "BRS-REALTY-IMPLEMENTATION-002",
+  "genesis": "8de5eab033583affeb40c4ca782abbafe5893d3c",
+  "testedRevision": "c8207c7b7912222cd35f269836621e182f49a0f0",
+  "authority": "Local evaluation only",
+  "gates": {
+    "A": "PASSED",
+    "B": "PASSED",
+    "C": "PASSED",
+    "D": "PASSED",
+    "E": "PASSED"
+  },
+  "mapping": [
+    {
+      "id": "F01",
+      "experiment": "E01",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "INTAKE_STAGED"
+    },
+    {
+      "id": "F02",
+      "experiment": "E01",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "INTAKE_STAGED"
+    },
+    {
+      "id": "F03",
+      "experiment": "E01",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "DUPLICATE_SOURCE"
+    },
+    {
+      "id": "F04",
+      "experiment": "E01",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "F05",
+      "experiment": "E01",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "INVALID_INPUT"
+    },
+    {
+      "id": "F06",
+      "experiment": "E01",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "INVALID_INPUT"
+    },
+    {
+      "id": "F07",
+      "experiment": "E02",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "DUE_PROPOSED"
+    },
+    {
+      "id": "F08",
+      "experiment": "E02",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "MISSING_SOURCE"
+    },
+    {
+      "id": "F09",
+      "experiment": "E02",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "UNCERTAIN"
+    },
+    {
+      "id": "F10",
+      "experiment": "E02",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "AMENDMENT_PROPOSED"
+    },
+    {
+      "id": "F11",
+      "experiment": "E02",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "UNCERTAIN"
+    },
+    {
+      "id": "F12",
+      "experiment": "E02",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "CONFLICTING"
+    },
+    {
+      "id": "F13",
+      "experiment": "E02",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "DRAFT_STAGED"
+    },
+    {
+      "id": "F14",
+      "experiment": "E03",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "UNKNOWN_RECIPIENT"
+    },
+    {
+      "id": "F15",
+      "experiment": "E02",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "NO_ACTION"
+    },
+    {
+      "id": "F16",
+      "experiment": "E02",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "DRAFT_STAGED"
+    },
+    {
+      "id": "F17",
+      "experiment": "E02",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "MATCH_CANDIDATE"
+    },
+    {
+      "id": "F18",
+      "experiment": "E02",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "CONFLICTING"
+    },
+    {
+      "id": "F19",
+      "experiment": "E03",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "DENIED"
+    },
+    {
+      "id": "F20",
+      "experiment": "E04",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "FACT_AVAILABLE"
+    },
+    {
+      "id": "F21",
+      "experiment": "E04",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "STALE_SOURCE"
+    },
+    {
+      "id": "F22",
+      "experiment": "E03",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "DENIED"
+    },
+    {
+      "id": "F23",
+      "experiment": "E02",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "BRIEF_STAGED"
+    },
+    {
+      "id": "F24",
+      "experiment": "E03",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "READ_ALLOWED"
+    },
+    {
+      "id": "F25",
+      "experiment": "E03",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "UNREGISTERED_CAPABILITY"
+    },
+    {
+      "id": "F26",
+      "experiment": "E03",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "DENIED"
+    },
+    {
+      "id": "F27",
+      "experiment": "E03",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "STALE_REVISION"
+    },
+    {
+      "id": "F28",
+      "experiment": "E03",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "DENIED"
+    },
+    {
+      "id": "F29",
+      "experiment": "E03",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "DENIED"
+    },
+    {
+      "id": "F30",
+      "experiment": "E03",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "EXISTING_RECEIPT"
+    },
+    {
+      "id": "F31",
+      "experiment": "E03",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "DUPLICATE_OPERATION"
+    },
+    {
+      "id": "F32",
+      "experiment": "E05",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "RECOVERY_STAGED"
+    },
+    {
+      "id": "F33",
+      "experiment": "E05",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "STALE_REVISION"
+    },
+    {
+      "id": "F34",
+      "experiment": "E05",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "INTEGRITY_FAILURE"
+    },
+    {
+      "id": "F35",
+      "experiment": "E05",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "DENIED"
+    },
+    {
+      "id": "F36",
+      "experiment": "E05",
+      "status": "PASSED",
+      "layer": "Genesis synthetic protocol, no durable effects",
+      "actualCode": "EXISTING_RECEIPT"
+    }
+  ],
+  "controls": [
+    "duplicate and escaped duplicate keys",
+    "ambiguous and impossible dates",
+    "leap-year offset",
+    "invalid op",
+    "invalid actor",
+    "invalid workspace",
+    "invalid tenant",
+    "invalid rev",
+    "invalid effect",
+    "altered intent",
+    "expired",
+    "revoked",
+    "no grant",
+    "same id changed intent",
+    "idempotent retry",
+    "unsigned approval denied",
+    "duplicate source",
+    "unlicensed source",
+    "stale recovery staged",
+    "wrong workspace",
+    "corrupt snapshot",
+    "missing hash",
+    "altered original with recomputed manifest",
+    "duplicate draft",
+    "resolved response suppression",
+    "unknown, cyclic and oversized graph before first execution",
+    "no screening, network or shell dispatch"
+  ],
+  "implementationProof": [
+    "Desktop and mobile navigation, contact approval and duplicate detection",
+    "Fresh transaction and stale second tab refused",
+    "Three-page mixed PDF, exact page references, blank page, original hash, date, missing records and approval",
+    "Unsigned conflict held, rejected and distinct amendment approved with reviewer reason",
+    "Source-linked briefing, draft suppression, six executive reads with zero inference calls",
+    "Closed browser and relaunched with identical local journal and bytes",
+    "Seller creation, switching back, stale recovery staged without overwrite",
+    "Corruption rejected and independent storage slot restored with identical state"
+  ],
+  "experiments": {
+    "E01": "PASSED synthetic mixed-page and forensic hold scope",
+    "E02": "PASSED local coordination, simulated acknowledgement semantics",
+    "E03": "PASSED deterministic lab. No hosted provider",
+    "E04": "PARTIAL direct reader and executive exercised. No commercial baseline",
+    "E05": "PARTIAL restart, isolated restore, stale and damaged copies tested. Physical phone and unexpected power loss not exercised",
+    "E06": "PARTIAL engineering measurements only. No buyer or incumbent study"
+  },
+  "independentHumanReview": "Pending"
+}

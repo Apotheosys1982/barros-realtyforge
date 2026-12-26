@@ -1,0 +1,131 @@
+{
+  "procedure": "EIL-FUNCTIONAL-INTEGRITY-001",
+  "at": "2026-12-26T20:01:39.223Z",
+  "rows": [
+    {
+      "id": "A",
+      "implementation": [
+        "src/app.js",
+        "src/intake.js",
+        "src/domain.js"
+      ],
+      "proof": [
+        "browser"
+      ],
+      "owner": "RealtyForge",
+      "simulation": "Fictional local transactions. No outside effects.",
+      "remaining": "Operator acceptance and physical mobile trial outstanding",
+      "dependency": "Pinned CCR and Reader, local rights only",
+      "release": "candidate",
+      "digests": [
+        "a2ce26582497b286c9f5b40d1cb71bc1ea62a2f66ad20f4ee3563dda7a2b552d",
+        "03473f91a0aa0cf107dce5a6f767e3ccece2f4da07608236645e1d1e572e15d1",
+        "e8489b64b3664b123cfc6f82de47b84aecd8b57ed19456e5ddffa11ae693c3a1"
+      ]
+    },
+    {
+      "id": "B",
+      "implementation": [
+        "src/executive.js"
+      ],
+      "proof": [
+        "graphs",
+        "browser"
+      ],
+      "owner": "RealtyForge",
+      "simulation": "Fictional local transactions. No outside effects.",
+      "remaining": "Operator acceptance and physical mobile trial outstanding",
+      "dependency": "Pinned CCR and Reader, local rights only",
+      "release": "candidate",
+      "digests": [
+        "0a86643598f5898ba2c79eff6250c4280cf06a6e858ee09304437b0dd72c087a"
+      ]
+    },
+    {
+      "id": "C",
+      "implementation": [
+        "src/workspace.js",
+        "src/protocol.js"
+      ],
+      "proof": [
+        "denial",
+        "browser"
+      ],
+      "owner": "RealtyForge",
+      "simulation": "Fictional local transactions. No outside effects.",
+      "remaining": "Operator acceptance and physical mobile trial outstanding",
+      "dependency": "Pinned CCR and Reader, local rights only",
+      "release": "candidate",
+      "digests": [
+        "3ae8737dc792d2488368cfb0da7cafcb827fac10ee4092097ab917443f3d8797",
+        "a7f9763ce961ef1a8b9da09f1eecfd3798ccd007d944387c9b0db5971c254249"
+      ]
+    },
+    {
+      "id": "D",
+      "implementation": [
+        "src/storage.js",
+        "src/workspace.js"
+      ],
+      "proof": [
+        "browser",
+        "denial"
+      ],
+      "owner": "RealtyForge",
+      "simulation": "Fictional local transactions. No outside effects.",
+      "remaining": "Operator acceptance and physical mobile trial outstanding",
+      "dependency": "Pinned CCR and Reader, local rights only",
+      "release": "candidate",
+      "digests": [
+        "c4871e6c1902d7662e79101fe0fd4f94ef302ee0f44846bcd0b851975c89e329",
+        "3ae8737dc792d2488368cfb0da7cafcb827fac10ee4092097ab917443f3d8797"
+      ]
+    },
+    {
+      "id": "E",
+      "implementation": [
+        "build.mjs",
+        "serve.mjs",
+        "package-lock.json"
+      ],
+      "proof": [
+        "browser",
+        "rebuild"
+      ],
+      "owner": "RealtyForge",
+      "simulation": "Fictional local transactions. No outside effects.",
+      "remaining": "Operator acceptance and physical mobile trial outstanding",
+      "dependency": "Pinned CCR and Reader, local rights only",
+      "release": "candidate",
+      "digests": [
+        "2aed9664215feebaa7d49cef2d916a9bdf9b306c22dccf3c01939408e3e611f0",
+        "bee2a1187fdae3623b40a5857e184e1fb2bb72c40ec4d401143259c4318d6ee9",
+        "332badade653311a1273543c292864be7b58e32e322bdb842b7c87e4aec601e3"
+      ]
+    }
+  ],
+  "receipts": {
+    "browser": {
+      "passed": true,
+      "sha256": "1a851c575377a34242acf80397fc0d44e2e74797010ab452488ff3d918f1e0b4"
+    },
+    "graphs": {
+      "passed": true,
+      "sha256": "eed6fd7802665e060b82e47275c861e4fbfb9902d6d4b435eefd0616b2558855"
+    },
+    "denial": {
+      "passed": true,
+      "sha256": "eed6fd7802665e060b82e47275c861e4fbfb9902d6d4b435eefd0616b2558855"
+    },
+    "rebuild": {
+      "passed": true,
+      "sha256": "726c0bdfe6e484da80899c4e1d019fb42014ef62948659f20fd705d1050df0b3"
+    }
+  },
+  "open": [],
+  "negatives": [
+    "omitted requirement",
+    "changed owner",
+    "failed behavioral evidence"
+  ]
+}

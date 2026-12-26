@@ -1,0 +1,26 @@
+{
+  "project": "BARROS RealtyForge",
+  "version": "0.1.0-rc.1",
+  "workOrder": "BRS-REALTY-IMPLEMENTATION-002",
+  "genesis": "8de5eab033583affeb40c4ca782abbafe5893d3c",
+  "testedRevision": "c8207c7b7912222cd35f269836621e182f49a0f0",
+  "authority": "Local evaluation only",
+  "startUTC": "2026-12-26T19:45:22+00:00",
+  "throughRuntimeFreezeSeconds": 903,
+  "intakeDesignDependencyWindowSeconds": 238,
+  "implementationAndTestingWindowSeconds": 665,
+  "independentBrowserTestMs": 24889,
+  "installReportsSeconds": [
+    6,
+    2
+  ],
+  "measurement": "Wall intervals through runtime freeze, include tool waits and overlaps. Fresh checkout, reporting and Board submission follow that interval. No separate active agent CPU time or operator effort measured.",
+  "agentActiveSeconds": null,
+  "operatorSeconds": null,
+  "directReuse": "3 unchanged DocumentReader JS files and one CCR package. 5 reader files total including manifest and license. 3 public runtime entry files compared. One external EIL validator.",
+  "newSource": "7 app JS files including protocol adapter, 2 build/serve scripts, launcher, HTML, CSS, two generated visual assets and 2 JavaScript test programs. All nine domain surfaces owned by RealtyForge.",
+  "integrationEffort": "Bound local worker, WASM and language assets to reader paths. Added native layer and file checks. Projected only read data into a two-wave CCR plan. Reused neither business rules nor identity. External test harness needed import path correction.",
+  "observedControls": "Stale tab commit, duplicate grant effects, ambiguous dates, unknown graph, unreviewed source replacement and corrupt restore rejected.",
+  "incumbentComparison": null,
+  "ROI": null
+}

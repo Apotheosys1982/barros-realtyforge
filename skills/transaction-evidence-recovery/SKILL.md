@@ -1,8 +1,8 @@
 ---
 id: RF-S15
 name: TransactionEvidenceRecovery
-version: "0.0.1"
-status: proposed-procedure
+version: "0.1.0-rc.1"
+status: lab-exercised
 ---
 
 # TransactionEvidenceRecovery
@@ -41,4 +41,4 @@ Fresh isolated recovery byte equality, stale revision staged, no duplicate effec
 - [Acceptance](../../verification/ACCEPTANCE.md)
 
 ## Evidence classification
-Documented procedural specification only: not installed, invoked, tested on a RealtyForge implementation, independently accepted or production-qualified.
+Digest and journal replay, stale staging, independent copy. See [scoped tests](../../verification/PHASE-I.md). No independent acceptance, installation as a global skill or production qualification.

@@ -1,0 +1,38 @@
+{
+  "work": "BRS-SURFACE-ROLLOUT-002",
+  "product": "RealtyForge",
+  "version": "v0.1.0-rc.1",
+  "upstream": "8de5eab033583affeb40c4ca782abbafe5893d3c",
+  "surface": "cded9061060dd1646ea1ddb68174a91eb2a36584",
+  "url": "https://barros-realtyforge.netlify.app/",
+  "netlify": "6b3044b840cc234bae06f0c5",
+  "verifiedFiles": 10,
+  "method": "Fresh Chrome contexts, service workers blocked, original Netlify production paths and byte inventory compared by file SHA-1. Screenshot digests use SHA-256.",
+  "publicChecks": {
+    "desktop": {
+      "actions": [
+        "theme keyboard toggle and return",
+        "grounded briefing"
+      ],
+      "widthChecks": 8,
+      "chrome": "159.0.8154.113",
+      "screenshot": "95a447c677152c8634c75d8b11e9b9268db2fed3053e1f44dd0dfca1b49ad86a"
+    },
+    "mobile": {
+      "actions": [
+        "theme keyboard toggle and return",
+        "grounded briefing"
+      ],
+      "widthChecks": 8,
+      "chrome": "159.0.8154.113",
+      "screenshot": "7e2393ad820deec04ceb77e0a2a9c89d1c52b1819a80d2a1fab9a37aab8f303a"
+    }
+  },
+  "local": "Node verification and browser workflow including transaction intake, conflicts, drafts, restart and recovery.",
+  "boundaries": "Synthetic single-profile evaluation. Follow-ups remain drafts. Browser data is local and unencrypted. A source rebuild requires separate authorized inputs.",
+  "notExercised": [
+    "Physical iPhone",
+    "Existing device cache migration",
+    "Screen reader"
+  ]
+}

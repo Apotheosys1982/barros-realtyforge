@@ -1,8 +1,8 @@
 ---
 id: RF-S16
 name: ResidentAgentCapabilityDispatch
-version: "0.0.1"
-status: proposed-procedure
+version: "0.1.0-rc.1"
+status: lab-exercised
 ---
 
 # ResidentAgentCapabilityDispatch
@@ -42,4 +42,4 @@ Model-off dispatch works; denied control has zero effects; idempotent retry retu
 - [Acceptance](../../verification/ACCEPTANCE.md)
 
 ## Evidence classification
-Documented procedural specification only: not installed, invoked, tested on a RealtyForge implementation, independently accepted or production-qualified.
+Actual deterministic CCR graph, reviewed effects separate. See [scoped tests](../../verification/PHASE-I.md). No independent acceptance, installation as a global skill or production qualification.

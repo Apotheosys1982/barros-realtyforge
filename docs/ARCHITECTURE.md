@@ -1,33 +1,19 @@
-# Proposed architecture · reuse before reinvention
+# Cooperative workstation
+
+The browser owns the local profile. A small Node process serves only built assets on IPv4 loopback. There is no application server API. No application needs MicroForge installed.
 
 ```text
-Human / licensed reviewer
-    | graphical DealDesk + draft conversation / optional voice
-    v
-Trusted intent boundary -> schema + role + tenant + expected revision
-    | registered typed request  (never model-owned credentials)
-    v
-CognitionForge candidate executive -> capability registry (allowlisted)
-    | dependency DAG, bounded resources; deterministic modules
-    v
-Transaction / evidence workspace -> local journal + immutable source hashes
-    | review proposals, approved local transitions, receipt (same revision CAS)
-    +-> optional model provider (read-only bounded context; off by default)
-    +-> pending-reply/clock scheduler (approved read and draft only)
-    +-> adapters (explicit consent, separate credentials, dry-run before commit)
-    +-> verification / EIL intervention register / recovery
+Operator → transaction controls → reviewed local intent → authority → atomic IndexedDB journal
+        ↘ question → bounded route → CognitionForge scope → registered read → links / draft proposal
+File → signature & size gate → PDF.js text + ClaimsForge OCR → page review → approved revision
 ```
 
-A model interprets intent and proposes structured values, never constructs the authoritative graph, decides dates, approves a record, classifies housing leads, generates unbounded tools or makes commitments. UI and agent share one application-owned state; outputs include source/revision/uncertainty. The deterministic path can index supplied forms or manual values, compute explicitly confirmed fictional rules, show gaps and draft updates without a model. Anything uncertain is held for licensed review. The broker supplies current rules; engine does not interpret legal obligations.
+## Evidence and authority
 
-## Execution profiles (all proposed)
-| Profile | Advantages | Proof owed / limits |
-|---|---|---|
-| Local browser | Stable origin, manual workflows, optional local inference worker, IndexedDB/OPFS candidate; no provider upload | Browser APIs feature-detect; encrypted, scoped workspace and export; first-load assets separate from offline; physical mobile, eviction/recovery and key lifecycle untested |
-| Hybrid | Same UI, narrow authenticated API to customer-hosted OCR/scheduler or approved integrations | Host process restrictions; per-tenant API authorization, key storage, revocation, replay, no arbitrary shell; no private gateway access by default |
-| Dedicated hosted | Durable queue, tenant isolation, licensed business collaboration | Separate build and approval, security/privacy audit, region/retention, backup/drill, logging and incident response; new operating expense |
- 
-Recommendation: start browser/no-model with a local synthetic workspace; only later consider isolated hybrid or hosted adapters based on verified needs. Browser closure/OS suspension makes background timing unreliable: render due/overdue after reopen; hosted dispatch must be separately qualified. VoiceForge public host and TerminalForge are optional future bridges, not requirements or authorization. Pi root agent-core and streaming adapter may be candidates; terminal CLI, Node/SQLite and host-specific imports are deferred. See [DEPENDENCIES](../DEPENDENCIES.md). Model/language independence means versioned serialized contracts can be implemented by alternative engines, not that every package is automatically portable.
+The reader runs English OCR in a browser worker on rendered pages and images. PDF.js separately collects native text. Visible-page OCR drives labeled date proposals. Native differences and weak or blank pages produce review warnings. Date fields retain page and matched line. Page photos and extracted text are derivatives. Original bytes remain separate under a SHA-256 identity. Starter cards are labeled synthetic transcriptions without original files. A file with detected unsigned or draft wording is held for replacement. Text detection cannot verify signatures or authority. The operator selects document type and confirms or corrects dates.
 
-## State and authority
-Tenant -> workspace -> deal -> immutable source version -> extraction candidate -> human-reviewed fields -> proposed obligations -> confirmed schedule -> read-only worklist -> draft/approval request -> future authorized adapter. Contacts are scoped records, never ranked or autoselected by protected traits. Store stale proposal separately; app state only changes with CAS, valid current approval, explicit effect scope and receipt. Approved facts never get overwritten by a later draft or recovery without resolution. A scheduler captures a user-supplied clock, dedups an occurrence, queues only allowed action, and makes failure and missed runs visible.
+The fixed registry expands a scope dependency then one read. No graph, command, URL or credential comes from evidence. Questions can produce a status preview and links. Only a separate form saves the draft. The last 20 messages keep their scope, revision and trace. The first release does not provide open-ended language understanding. The nine read paths include help and recent activity. Links return to current records, so compare the snapshot revision before relying on old summaries.
+
+The domain adapter uses a private local intent schema with actor, workspace, tenant, expected revision, operation ID, target, effect and operation-specific payload. In-memory single-use grants bind a sorted JSON digest and two-minute expiry. The write path checks scope, revision, token, idempotency and payload before replacing the state and receipt atomically. Exact retries return existing receipts. Browser storage compares workspace and revision in the same read-write transaction. A stale tab must reload. This boundary prevents normal application mistakes. A person controlling the profile or script runtime can change local data. Hashes alone provide no proof of origin.
+
+The separate Genesis v1 experiment adapter consumes synthetic commands and compares observations. Simulated permission fields never grant write authority. Scope, time and revision belong to the workstation. Access to connectors, identity services, payment systems, shell, outbound messages or external customer data is absent.
