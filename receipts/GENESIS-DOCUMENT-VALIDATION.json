@@ -1,11 +1,19 @@
 {
-  "result": "FAIL",
+  "result": "PASS",
   "mode": "prepublication",
   "checked": {
-    "payload_files_hashed": 54
+    "payload_files_hashed": 54,
+    "json_files": 14,
+    "internal_links": 126,
+    "skills": 18,
+    "market_sources": 19,
+    "public_reuse_rows": 13,
+    "public_pinned_path_observations": 66,
+    "fixture_commands": 36,
+    "oracle_sanity_checks": 6,
+    "badges_verified": 5,
+    "total_files": 56
   },
-  "errors": [
-    "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-  ],
+  "errors": [],
   "application_runs": 0
 }
