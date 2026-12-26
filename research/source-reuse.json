@@ -1,0 +1,573 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-12-25 Pacific",
+  "inventory": {
+    "observed_accessible": 27,
+    "public": 21,
+    "restricted": 6,
+    "public_repositories": [
+      "Apotheosys1982/elite-ai-landing",
+      "Apotheosys1982/opencode_build_agent",
+      "Apotheosys1982/Terminus-lab-kernel",
+      "Apotheosys1982/SV2",
+      "Apotheosys1982/chat-first-surface-shell",
+      "Apotheosys1982/lex-4i",
+      "Apotheosys1982/solace-arroyo",
+      "Apotheosys1982/whiteout-beyond-the-ridge",
+      "Apotheosys1982/frontier-ground",
+      "Apotheosys1982/aether-observatory",
+      "Apotheosys1982/alpine",
+      "Apotheosys1982/barros-spatial",
+      "Apotheosys1982/barros-spatial-agent-kit",
+      "Apotheosys1982/voiceforge",
+      "Apotheosys1982/barros-motionforge",
+      "Apotheosys1982/barros-cognitionforge",
+      "Apotheosys1982/barros-fieldnote",
+      "Apotheosys1982/barros-intervention-ledger",
+      "Apotheosys1982/barros-remote-gateway",
+      "Apotheosys1982/barros-compilerforge",
+      "Apotheosys1982/barros-realtyforge"
+    ],
+    "note": "Restricted repositories reviewed separately where relevant; private identities, paths and results excluded. No repository modifies or executes components."
+  },
+  "rows": [
+    {
+      "id": "R-lex-4i",
+      "repository": "Apotheosys1982/lex-4i",
+      "commit": "c1eeda7c08a6113e8812f4bb0c82709bf8510bcf",
+      "classification": "AdaptedReuseCandidate",
+      "responsibility": "Page- and digest-linked evidence intake; Python evidence-index and text parsing, browser OCR via separate package",
+      "dependencies": "Node >=22.18, React, PDF.js, Tesseract.js, pdf-lib, bundled reader/runtime; Python legacy modules",
+      "existing_evidence": "Evaluation rc.1 ten proof runners expected markers, 5 candidate/30 open or partial requirements; no physical iPhone or production clearance",
+      "candidate_application": "DocumentIntelligence and source-locator export",
+      "portability": "Legacy text parser is not an OCR recognizer; bundle dependencies have separate rights; native/scan/mixed/blank page coverage and error review needed",
+      "rights": "MIT on repository original files, check bundled proprietary notices; no code copied",
+      "required_checks": "Test unseen raster and mixed native/scan PDF; keep all pages and original bytes; validate output coordinates and stale revision.",
+      "reviewed_paths": [
+        {
+          "path": "LICENSE",
+          "blob": "38da0b1e84db1d9db6f29fb20d56fc7d627d0395",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "package.json",
+          "blob": "14e47009fdc5779186b93f603cf2716842efa91c",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "README.md",
+          "blob": "6cf5ebb91c30369a66e7cc8e0b96e8c2d09ae6a5",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "BLACKBOX.md",
+          "blob": "f3fd8010a720c0ee52594a215faecd12fbfa76fc",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "lex_4i/ingest.py",
+          "blob": "9f320c665e08d66812184af9a31ed3a408d9fc38",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "lex_4i/evidence_index.py",
+          "blob": "089c53a0e5fa927b8f3075d51c169eaafa203f16",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "lex_4i/hashing.py",
+          "blob": "f28d471b17187e5197a42c4d89869bc33f46dfba",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "docs/proof/ocr.json",
+          "blob": "9bc8efad9a883138f2257d3ef6902f9ee31709c2",
+          "reviewed_lines": "1–85 or full shorter file"
+        }
+      ],
+      "executed_in_realtyforge": false
+    },
+    {
+      "id": "R-barros-cognitionforge",
+      "repository": "Apotheosys1982/barros-cognitionforge",
+      "commit": "5068c89ebdee0644fccf5943f37ee799e2a0405c",
+      "classification": "AdaptedReuseCandidate",
+      "responsibility": "Executive graph and typed procedure registry; trusted keyed providers and persistent coverage states",
+      "dependencies": "ES module, Node >=22.12 in test harness; browser crypto and structuredClone, no mandatory model",
+      "existing_evidence": "rc.10 receipt 43 Node tests, 500 inventory checks, 135 positive +10 negative workshop cases; recorded decisions not fresh inference",
+      "candidate_application": "Capability registry, executive coordination, property evidence and model optionality",
+      "portability": "New real estate domain contract and authorized broker review required; no automatic universal generalization",
+      "rights": "Proprietary public inspection, prior written permission for use/copy/integration beyond stated rights; owner approval for implementation separately",
+      "required_checks": "Use isolated no-model transaction graph; reject unknown/cyclic capabilities and arbitrary URLs; verify authorization outside CCR.",
+      "reviewed_paths": [
+        {
+          "path": "LICENSE",
+          "blob": "ae1b4aa40e736188f268d91fd04ffc0bbc286fad",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "package.json",
+          "blob": "1a41b7f283ee94f3b00baa860a5926275244813b",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "AGENTS.md",
+          "blob": "8d92680ed1e3fca4d3715d39126aeff78a530be7",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "BLACKBOX.md",
+          "blob": "f5c5d57374c094029c708aa93990a54b22bfe011",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "src/executive.js",
+          "blob": "dbaf97f52cd791be49bcab485788cd2aa6065f53",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "src/registry.js",
+          "blob": "9233c955583d0c89139f13f0887bd4c0b7eff291",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "src/provider.js",
+          "blob": "3f5fc7f6413c0983bb78859cd8b1fe1f1241dbfd",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "src/boundaries.js",
+          "blob": "2636d30d84473e72c2f9ada077bc0ea6723bbfba",
+          "reviewed_lines": "1–85 or full shorter file"
+        }
+      ],
+      "executed_in_realtyforge": false
+    },
+    {
+      "id": "R-barros-fieldnote",
+      "repository": "Apotheosys1982/barros-fieldnote",
+      "commit": "9647939851cfebfcbb6fac9b7ac0165e146857a2",
+      "classification": "ArchitecturalReference",
+      "responsibility": "Bounded domain consumer, IndexedDB state snapshot, phone worker and cooperative package wrapper",
+      "dependencies": "Node build, browser IndexedDB, model workers and local runtime archive",
+      "existing_evidence": "rc.18 receipt documents static assets and hosted 48 turns AI-disabled/simulated, local model qualification distinct",
+      "candidate_application": "Offline-first graphical workspace and useful no-model path",
+      "portability": "Academic content and inference assets not portable as real estate data; do not cache confidential files by default; no physical-phone inference proof imported",
+      "rights": "No repository license observed; embedded runtime separately restricted",
+      "required_checks": "Compare fresh browser origin, cache reuse, offline after prep, model disabled, storage denial and safe erase.",
+      "reviewed_paths": [
+        {
+          "path": "package.json",
+          "blob": "2133ba334f435c2413ac131b68c1dd2fac94fbb6",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "AGENTS.md",
+          "blob": "75044135e228f97c68ef1ed70ab2a3f9cceb15a9",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "BLACKBOX.md",
+          "blob": "7f9e550ecbb4f88c1e75877d8780ceb561991482",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "src/storage.js",
+          "blob": "27b820b1f00b9a3c13ed52d45c722d89002f88b7",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "src/cooperate.js",
+          "blob": "dcc8a0e74611db02b09b6da213073b8b8add79d1",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "src/phone-worker.js",
+          "blob": "6cdbdc78015ee7bc58c055c7104412074fb566de",
+          "reviewed_lines": "1–85 or full shorter file"
+        }
+      ],
+      "executed_in_realtyforge": false
+    },
+    {
+      "id": "R-voiceforge",
+      "repository": "Apotheosys1982/voiceforge",
+      "commit": "8a34db1f72b56f6adc271c204d317b6ca0fc8894",
+      "classification": "ArchitecturalReference",
+      "responsibility": "Host-specific agent proposal and isolated preview; scoped project execution",
+      "dependencies": "macOS arm64, Node22.18+, Swift helper, Codex SDK/CLI 0.179.0; Node process/filesystem",
+      "existing_evidence": "Standalone 0.2.0 receipt 13 tests, six Chrome viewport checks, wrong origin and bearer rejected; no RealtyForge trial",
+      "candidate_application": "Optional voice and preview lifecycle, draft/approve UX",
+      "portability": "Host and SDK are not browser-native; no Node fs or Codex privileges inherited; avoid mandatory voice",
+      "rights": "No license file established in inventory; public visibility is not a reuse license",
+      "required_checks": "Use mock provider and separate preview; cancel/reopen drafts; no host calls without separate authorization.",
+      "reviewed_paths": [
+        {
+          "path": "package.json",
+          "blob": "c8fcd212e2ea33b5c4de5e389f8527e473683cb2",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "AGENTS.md",
+          "blob": "ce5181873eac9684d6d8dc1ce075791e38f20f25",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "BLACKBOX.json",
+          "blob": "bb196f30d8d61233932e19fbc3b54249f0abbd80",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "src/agent.ts",
+          "blob": "633b789578faefef4f093a13cbb0aa871337247b",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "src/preview.ts",
+          "blob": "7bba21e3aec4f3fe5dc83cf6ee560944302fa876",
+          "reviewed_lines": "1–85 or full shorter file"
+        }
+      ],
+      "executed_in_realtyforge": false
+    },
+    {
+      "id": "R-barros-remote-gateway",
+      "repository": "Apotheosys1982/barros-remote-gateway",
+      "commit": "58fcf9dcdbf47ba0c52ff44958ad9f081f0d1acb",
+      "classification": "Deferred",
+      "responsibility": "Authorization, role/device checks, atomic revision storage and adapter boundaries",
+      "dependencies": "Node >=22.18 host, WebAuthn client/server, fs; browser front end",
+      "existing_evidence": "rc.4 receipt fresh disabled navigation plus synthetic host checks; previous rc.3 virtual passkeys; not real tenancy or production security",
+      "candidate_application": "Future customer-hosted workspace gateway",
+      "portability": "Keep current public-to-private restrictions; no route activation, credential reuse, or live data; fresh explicit owner authorization",
+      "rights": "Evaluation/recovery only per license; deployment/redistribution requires permission",
+      "required_checks": "Use isolated synthetic host with denied scope, revoked grant, tenant isolation and idempotent reconnect. Do not reopen existing links.",
+      "reviewed_paths": [
+        {
+          "path": "LICENSE",
+          "blob": "243e2c5660edeedfde0e6d5a3c7302f5999883a2",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "AGENTS.md",
+          "blob": "08ed722e7d7ca55a7305064862316a3ef425e697",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "package.json",
+          "blob": "f85d34bdb6a478f61b3d51d0fbb7f48dd23b6b77",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "BLACKBOX.md",
+          "blob": "28a31eeabaeab910db87ece3ebe9e4aa43d786d4",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "server/auth.mjs",
+          "blob": "9daad0150844665c285f4d2ec8f239f72f54e8e2",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "server/store.mjs",
+          "blob": "97a6cb6b537be539823135b9c35870447e0976a7",
+          "reviewed_lines": "1–85 or full shorter file"
+        }
+      ],
+      "executed_in_realtyforge": false
+    },
+    {
+      "id": "R-barros-intervention-ledger",
+      "repository": "Apotheosys1982/barros-intervention-ledger",
+      "commit": "2cb5c050589c86a784718ac07053f4bc7e5b1a65",
+      "classification": "AdaptedReuseCandidate",
+      "responsibility": "Weighted retrieval with project scope and historical procedure evidence",
+      "dependencies": "ES modules; React/Vite surface; Node registry and validation tooling",
+      "existing_evidence": "v1.3.0 receipt 86 checks, 29 discovery checks; old 3 comparative repairs equal accuracy, broader skills not independently trialed",
+      "candidate_application": "Intervention recovery, regression selection and capability evidence",
+      "portability": "Do not import private incidents or mistake search relevance for correctness; requalify retrieval on RealtyForge",
+      "rights": "Evaluation/review license; deployment or redistribution needs owner permission",
+      "required_checks": "Use new blind failure query; require correct citation and independent applicability assessment, record false positives.",
+      "reviewed_paths": [
+        {
+          "path": "LICENSE",
+          "blob": "93a64efd98d71440101249c6d63002425b1c50b4",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "package.json",
+          "blob": "a04a3ccb43b0cf4fdc0ccf07c3afd1de82c9cd0b",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "AGENTS.md",
+          "blob": "7d47c702484eb81bb0d07faddee94ce178d7072e",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "BLACKBOX.md",
+          "blob": "8474f3031813a939f7a0c0723017154e4ae8cc22",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "src/retrieve.js",
+          "blob": "fa87543a31819b08300d268c2da4dfc1c9ca9ff0",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "verification/experiment.json",
+          "blob": "bd1a5e9df9ee7cb5ccf8aa6ff7d668e19e98d49a",
+          "reviewed_lines": "1–85 or full shorter file"
+        }
+      ],
+      "executed_in_realtyforge": false
+    },
+    {
+      "id": "R-barros-compilerforge",
+      "repository": "Apotheosys1982/barros-compilerforge",
+      "commit": "70d7a6f632c4b0279347ea520983bcfad2b763d9",
+      "classification": "ArchitecturalReference",
+      "responsibility": "Genesis validator and reproducible source-to-artifact manifest methodology",
+      "dependencies": "Python 3 stdlib documentation checks",
+      "existing_evidence": "Genesis closure 55 files/15 skills, no compiler runs or implementation",
+      "candidate_application": "Publication integrity and comparative qualification",
+      "portability": "Do not depend on Blood or assume compiler performance; research contracts only",
+      "rights": "No implementation license established; original documentation inspection only",
+      "required_checks": "Negative control missing closure or mutated file; fresh anonymous recovery compared to digests.",
+      "reviewed_paths": [
+        {
+          "path": "AGENTS.md",
+          "blob": "29506909177fe0b09b15b445513df387b0e564c9",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "BLACKBOX.json",
+          "blob": "f452857eecf92f1b5192990ae835c4274f7cb67f",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "verification/validate_genesis.py",
+          "blob": "aafb65238ddacf9faedd5dfb2160357c08ceb761",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "docs/INTEGRATION-BOUNDARIES.md",
+          "blob": "d21c938ed016e0aff96c7bb56ae56b10325e9358",
+          "reviewed_lines": "1–85 or full shorter file"
+        }
+      ],
+      "executed_in_realtyforge": false
+    },
+    {
+      "id": "R-Terminus-lab-kernel",
+      "repository": "Apotheosys1982/Terminus-lab-kernel",
+      "commit": "3428cc06cc1d29248ccfcb06ecffb5eebef1c919",
+      "classification": "ArchitecturalReference",
+      "responsibility": "Portable doctrine/configuration and artifact pipeline seed",
+      "dependencies": "Python stdlib filesystem and JSON",
+      "existing_evidence": "Source and README observed, no independent current run",
+      "candidate_application": "Agent operating contract, registry mount and evidence export",
+      "portability": "Host filesystem calls not portable to browser, source is not proof of native installation",
+      "rights": "No license file observed; no copied code",
+      "required_checks": "Test declarative protocol with explicit adapter, allowlisted path and no activity outside task.",
+      "reviewed_paths": [
+        {
+          "path": "README.md",
+          "blob": "9957e2e855d468a4e7281732cfe47f8cba9d95f5",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "ai_lab_kernel.py",
+          "blob": "9972b68280a325cc7ea6e5197f75b949dd2f4f1e",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "operator_doctrine.json",
+          "blob": "df8d8b787298eaeb41c869850f357a10dfe63b7f",
+          "reviewed_lines": "1–85 or full shorter file"
+        }
+      ],
+      "executed_in_realtyforge": false
+    },
+    {
+      "id": "R-chat-first-surface-shell",
+      "repository": "Apotheosys1982/chat-first-surface-shell",
+      "commit": "6a425c1e86d24b1f1cf4c823a04a7aecc7d1e5a4",
+      "classification": "AdaptedReuseCandidate",
+      "responsibility": "Browser UI state events, bounded assistant source map and artifact routing",
+      "dependencies": "HTML/JS static surface, Node>=20 validation and Python server",
+      "existing_evidence": "Project validation command and state receipts documented; not replayed",
+      "candidate_application": "Graphical/conversational surface and evidence inbox",
+      "portability": "Old artifact routes and source registry need domain/consent adaptation, avoid transcript authority",
+      "rights": "No license file observed; source access not redistribution right",
+      "required_checks": "Browser keyboard/touch, no-model view, current evidence IDs, injection text treated as data.",
+      "reviewed_paths": [
+        {
+          "path": "README.md",
+          "blob": "1aaf9e8da25aa877b6927571a86e2a40c21be810",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "package.json",
+          "blob": "9589106e53dd5e68bf2fbf49f9aec1b53f724231",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "docs/ARCHITECTURE.md",
+          "blob": "4e5d02adf40d0160a9a319ad4cb636f97fb34302",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "assistants/chat-first-surface-shell/public/state-events.js",
+          "blob": "c0a081aa71102492fea4c2eee04b4b53c9d8ca02",
+          "reviewed_lines": "1–85 or full shorter file"
+        }
+      ],
+      "executed_in_realtyforge": false
+    },
+    {
+      "id": "R-barros-spatial",
+      "repository": "Apotheosys1982/barros-spatial",
+      "commit": "206b047f45e94a677b1b3047e50e8f172727af98",
+      "classification": "Deferred",
+      "responsibility": "Source archive and build recovery, visual exhibit conventions",
+      "dependencies": "Repository includes multiple engine-specific environments; not a shared real-estate runtime",
+      "existing_evidence": "Readme/agent guidance observed, no engine executed",
+      "candidate_application": "Future optional property visualization only",
+      "portability": "No verified property geometry, addresses, survey or MLS data; rendering not proof of transaction value",
+      "rights": "Check individual asset and package rights; no redistribution assumed",
+      "required_checks": "Only if buyer need confirmed, validate source/geometry rights and performance on target devices.",
+      "reviewed_paths": [
+        {
+          "path": "AGENTS.md",
+          "blob": "96c22e653b2da1f41a1058979536a8ccd1555b3c",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "README.md",
+          "blob": "3199a3bafc9e85dc3164c597c222ab84192d3d34",
+          "reviewed_lines": "1–85 or full shorter file"
+        }
+      ],
+      "executed_in_realtyforge": false
+    },
+    {
+      "id": "R-barros-motionforge",
+      "repository": "Apotheosys1982/barros-motionforge",
+      "commit": "2ddf5352abb8d9c3f4bc129431628747690b8cee",
+      "classification": "Rejected",
+      "responsibility": "Human articulation and movement diagnostics; release recovery methodology may inform QA",
+      "dependencies": "Node/Python build, browser visualization",
+      "existing_evidence": "0.3.0 receipt physical-phone and visual acceptance pending; source proof not RealtyForge proof",
+      "candidate_application": "No transaction coordination dependency",
+      "portability": "Human motion simulation does not solve initial document/admin purpose",
+      "rights": "No license file observed; asset terms separate",
+      "required_checks": "Do not import; reconsider only if authorized new product scope.",
+      "reviewed_paths": [
+        {
+          "path": "package.json",
+          "blob": "4d76df2575525a47104951f77112fbdadb40b97c",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "AGENTS.md",
+          "blob": "b70d82f7ce94d733319c373294ff0cb3c50f21a8",
+          "reviewed_lines": "1–85 or full shorter file"
+        },
+        {
+          "path": "BLACKBOX.json",
+          "blob": "0bb92376d681103bd93fadf1060aa3dcb5340a64",
+          "reviewed_lines": "1–85 or full shorter file"
+        }
+      ],
+      "executed_in_realtyforge": false
+    },
+    {
+      "id": "R-opencode_build_agent",
+      "repository": "Apotheosys1982/opencode_build_agent",
+      "commit": "dddb1449129f4b99811a6c11528d55c7b32ace6f",
+      "classification": "ArchitecturalReference",
+      "responsibility": "Historical agent-building project README",
+      "dependencies": "Host CLI context, README only reviewed",
+      "existing_evidence": "No current qualification receipt inspected",
+      "candidate_application": "Possible historical harness design comparison",
+      "portability": "Do not infer reusable module or grant terminal access",
+      "rights": "No license file observed; no copied code",
+      "required_checks": "Inspect exact source and license only if need established.",
+      "reviewed_paths": [
+        {
+          "path": "README.md",
+          "blob": "e2a33585a0db56664516ee38978430119cc2b17d",
+          "reviewed_lines": "1–85 or full shorter file"
+        }
+      ],
+      "executed_in_realtyforge": false
+    },
+    {
+      "id": "R-pi-core",
+      "repository": "agentic-labs/pi-mono",
+      "commit": "08dc60bc52d89d6823a9738cc90b1916e5e446e5",
+      "classification": "AdaptedReuseCandidate",
+      "responsibility": "Agent event stream, typed tool requests, stream proxy and state; agent-core separate from host CLI",
+      "dependencies": "@earendil-works/pi-agent-core 0.85.1 and pi-ai 0.85.1; TS ESM; conditional host exports and separate SQLite adapter",
+      "existing_evidence": "Pinned source and manifests reviewed only",
+      "candidate_application": "Optional resident-agent adapter, not the executive or authorization boundary",
+      "portability": "Browser root/proxy imports require bundling and transitive audit; Node/SQLite/CLI extensions are host-specific; upstream explicitly not a permission sandbox",
+      "rights": "MIT, retain copyright and notice if implementation uses code; no installation or vendoring at Genesis",
+      "required_checks": "Bundle minimal browser import, no node builtins/credentials, mock stream/no model, abort and unknown tool failure; independently enforce scope and approved effects. Host CLI not embedded.",
+      "reviewed_paths": [
+        {
+          "path": "LICENSE",
+          "blob": "b0a8e9b81083294360c69b4ec45d3d39a2b28197",
+          "reviewed_lines": "1–120 or full shorter file"
+        },
+        {
+          "path": "README.md",
+          "blob": "730033651bd95551b5e0c34189ec823d07a174b1",
+          "reviewed_lines": "1–120 or full shorter file"
+        },
+        {
+          "path": "packages/agent/README.md",
+          "blob": "b81d661e0238f8a9075b72e7298387bfc9912354",
+          "reviewed_lines": "1–120 or full shorter file"
+        },
+        {
+          "path": "packages/agent/package.json",
+          "blob": "579e65419476c07ba481859f2b8c020ff52c3a0d",
+          "reviewed_lines": "1–120 or full shorter file"
+        },
+        {
+          "path": "packages/agent/src/agent-loop.ts",
+          "blob": "193e3faf9607fee37207c1cd9ec337f1eab8cec5",
+          "reviewed_lines": "1–120 or full shorter file"
+        },
+        {
+          "path": "packages/agent/src/proxy.ts",
+          "blob": "26192e665faf98a7ff0dfa8c084695e883769a01",
+          "reviewed_lines": "1–120 or full shorter file"
+        },
+        {
+          "path": "packages/ai/package.json",
+          "blob": "8e936ed9f715dd28c4701837a124639ccb574cf1",
+          "reviewed_lines": "1–120 or full shorter file"
+        },
+        {
+          "path": "packages/coding-agent/README.md",
+          "blob": "6445443f905d2417afa0b0bd91ab1dfad0cf1bb6",
+          "reviewed_lines": "1–120 or full shorter file"
+        },
+        {
+          "path": "packages/coding-agent/package.json",
+          "blob": "e3edfd0a338f677a3f90b884ac06a58deac02ccc",
+          "reviewed_lines": "1–120 or full shorter file"
+        },
+        {
+          "path": "packages/coding-agent/src/core/extensions/types.ts",
+          "blob": "eaff3a86ebf50ec543faf936699f5e6c84dfdf65",
+          "reviewed_lines": "1–120 or full shorter file"
+        }
+      ],
+      "executed_in_realtyforge": false
+    }
+  ]
+}

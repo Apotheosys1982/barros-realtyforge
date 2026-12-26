@@ -1,0 +1,12 @@
+{
+  "schema_version":"1.0",
+  "rows":[
+    {"pain":"Fragmented intake and repeated form entry","sources":["M04","M05","M06"],"capability":"DealDesk/DocumentIntelligence","hypothesis":"Single evidence-linked intake reduces rekeying","measure":"minutes per reviewed file and field mismatch rate","unknown":"Which vendor system is incumbent; access rights"},
+    {"pain":"Uncertain dates and missed obligations","sources":["M04","M09","M10"],"capability":"DeadlineEngine","hypothesis":"Confirmed dates and unresolved items visible without guessing","measure":"missed obligations, false alerts, review minutes","unknown":"Broker/jurisdiction rule definitions and current baseline"},
+    {"pain":"Missing or unreviewed documents","sources":["M04","M06","M07"],"capability":"DocumentIntelligence","hypothesis":"Broker-supplied criteria and page evidence identify missing packet requirements","measure":"critical omissions detected; false positives","unknown":"Form rights and exact checklist"},
+    {"pain":"Routine correspondence and status chasing","sources":["M01","M03","M05"],"capability":"FollowUpAssistant/DailyOperationsBriefing","hypothesis":"Draft-only queue reduces administrative time","measure":"review time, approval overrides, duplicate draft rate","unknown":"Desired cadence and recipient policies"},
+    {"pain":"Duplicated/conflicting CRM contacts","sources":["M01","M05","M08"],"capability":"ContactIntelligence","hypothesis":"Reconcile proposed matches without auto-merge","measure":"false merge rate, saved re-entry minutes","unknown":"CRM shapes, identity consent and API availability"},
+    {"pain":"Untrusted property facts","sources":["M03","M11","M12","M15"],"capability":"PropertyIntelligence","hypothesis":"Scoped source-backed facts and expiry flag improve review","measure":"unsupported asserted facts, citations verified","unknown":"Authorized data licensing; no MLS access"},
+    {"pain":"Adoption friction and cost","sources":["M01","M02","M03"],"capability":"PersistentWorkspace/ResidentAgent","hypothesis":"Useful no-model path and guarded workflows reduce onboarding overhead","measure":"completion, time, model calls, training minutes, total cost","unknown":"Willingness to pay and support expectations"}
+  ]
+}
