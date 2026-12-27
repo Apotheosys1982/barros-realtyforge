@@ -34,3 +34,9 @@ For a separate reconstruction use the [recovery procedure](RECOVERY.md). Control
 - Genesis remains available at 8de5eab033583affeb40c4ca782abbafe5893d3c. Run its documentation validator only in that checkout.
 
 Unencrypted single-profile evaluation. Local approval simulations have no enterprise identity assurance. Real contracts, live connectors, messages, valuations and regulated decisions are outside scope. All original BARROS rights reserved. The generated property visuals depict fictional examples. Shield-style documentation badges use shields.io. The running app requests no badge or remote image.
+
+## Public presentation
+
+[Open RealtyForge](https://barros-realtyforge.netlify.app/) · [Install identity and release notes](presentation/RELEASE.md)
+
+[![Public preview for RealtyForge](presentation/files/barros-card-bcb39aa3c7.jpg)](https://barros-realtyforge.netlify.app/)

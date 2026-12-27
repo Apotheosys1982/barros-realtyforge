@@ -31,3 +31,5 @@ await build({
   legalComments: "eof",
 });
 console.log("RealtyForge ready");
+import presentPublicIdentity from "./presentation/install.mjs";
+presentPublicIdentity("dist");

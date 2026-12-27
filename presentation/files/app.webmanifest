@@ -1,0 +1,30 @@
+{
+  "name": "BARROS RealtyForge",
+  "short_name": "RealtyForge",
+  "id": "/",
+  "scope": "/",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#0B513B",
+  "background_color": "#F5F7F4",
+  "icons": [
+    {
+      "src": "https://barros-realtyforge.netlify.app/barros-192-67a98a6f2f.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://barros-realtyforge.netlify.app/barros-512-8cea6b218d.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://barros-realtyforge.netlify.app/barros-512-8cea6b218d.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

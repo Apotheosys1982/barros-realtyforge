@@ -28,3 +28,7 @@ This operator-issued order supersedes the historical Genesis implementation hold
 9. Promotion is operator-controlled, after independent review; publish actual immutable readback receipt, preserve prior accepted revision, never claim acceptance merely because documents validate. Keep confidential source paths, data, keys and conversations out of public history.
 
 Genesis hard stop: no Codex, no application, no external outreach, no existing repository change, no private-source disclosure. Publication only.
+
+## Public presentation
+
+Apply the [Surface v0.1.0 presentation gate](https://github.com/Apotheosys1982/barros-surface/blob/main/PRESENTATION.md) before closing any public release. Verify the linked demo, desktop and mobile task, installed identity, server-delivered social preview and GitHub presentation. Run the Surface negative controls and compare live bytes against the approved build. Preserve runtime ownership and private boundaries.
